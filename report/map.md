@@ -9,7 +9,7 @@
 - [x] I1 この分野の知見はどこに集まっているか（媒体・言語圏） — ロシア語の個人研究サイトとロシア語版 Wikipedia
 - [x] I2 誰が設計したか — fotoussr-sport.md:18
 - [x] I3 名称 ГельВЭТА の由来と試作 — ruwiki-sport.md:152
-- [ ] I4 当時（1930年代）の報道 — fotoussr-sport.md:43（誌面本文は未保存）
+- [x] I4 当時（1930年代）の報道 — sf1934-07.txt、sf1935-01.txt、sf1936-07.txt
 - [x] I5 特許（発明者証） — su38862.md、su41840.md、su114106.md
 - [x] I6 生産数と時期 — fotoussr-sport.md:59
 
@@ -25,3 +25,17 @@
 | 〔公式〕SU114106A1 Фотозатвор обтюраторного типа | su114106.md | https://patents.google.com/patent/SU114106A1/ru | 1周・ruwiki 注 |
 | 〔まとめ〕ロシア語版 Wikipedia「Фокальный затвор」 | ruwiki-focal.md | https://ru.wikipedia.org/wiki/%D0%9E%D0%B1%D1%82%D1%8E%D1%80%D0%B0%D1%82%D0%BE%D1%80%D0%BD%D1%8B%D0%B9_%D0%B7%D0%B0%D1%82%D0%B2%D0%BE%D1%80 | 1周・検索 |
 | 〔まとめ〕ロシア語版 Wikipedia「Киев-10」 | ruwiki-kiev10.md | https://ru.wikipedia.org/wiki/%D0%9A%D0%B8%D0%B5%D0%B2-10 | 1周・検索 |
+| 〔公式〕『Советское фото』1934年7号（10月）Дм. Чернов「Год новых камер」 | sf1934-07.txt | https://electro.nekrasovka.ru/books/6172741 | 2周・ネクラーソフ図書館 |
+| 〔公式〕『Советское фото』1935年1号 И. Уваров／М. Клейнерман | sf1935-01.txt | https://electro.nekrasovka.ru/books/6172482 | 2周・ネクラーソフ図書館 |
+| 〔公式〕『Советское фото』1936年2号「Камера Экзакта Ихаге」 | sf1936-02.txt | https://electro.nekrasovka.ru/books/6172738 | 2周・ネクラーソフ図書館 |
+| 〔公式〕『Советское фото』1936年7号 Д. Бунимович「Камера „Спорт“」 | sf1936-07.txt | https://electro.nekrasovka.ru/books/6172893 | 2周・ネクラーソフ図書館 |
+| 〔公式〕『Советское фото』1938年14号 Вейсенберг ほか「Новая фотоаппаратура」（OCR） | sf1938-14-ocr.md | https://electro.nekrasovka.ru/books/1932 | 3周・ネクラーソフ図書館 |
+| 〔公式〕『Советское фото』1938年15号 В. Рыбников「ФЭД или „Спорт“?」と年間索引（OCR） | sf1938-15-ocr.md | https://electro.nekrasovka.ru/books/1933 | 3周・ネクラーソフ図書館 |
+| 〔公式〕『Советское фото』1937年12号 年間索引（OCR） | sf1937-12-index-ocr.md | https://electro.nekrasovka.ru/books/1947 | 3周・ネクラーソフ図書館 |
+| 〔公式〕『Советское фото』1939年1号 | sf1939-01.txt | https://electro.nekrasovka.ru/books/6173792 | 3周・ネクラーソフ図書館 |
+| 〔公式〕『Советское фото』1939年4号 | sf1939-04.txt | https://electro.nekrasovka.ru/books/6173108 | 3周・ネクラーソフ図書館 |
+| 〔公式〕『Советское фото』1939年7号 Д. Бунимович「Камера «Спорт»」 | sf1939-07.txt | https://electro.nekrasovka.ru/books/6173251 | 3周・ネクラーソフ図書館 |
+| 〔公式〕『Советское фото』1940年1号 К. Касаткин | sf1940-01.txt | https://electro.nekrasovka.ru/books/6175447 | 3周・ネクラーソフ図書館 |
+| 〔公式〕『Советское фото』1940年12号 Грюнталь | sf1940-12.txt | https://electro.nekrasovka.ru/books/6176280 | 3周・ネクラーソフ図書館 |
+| 〔公式〕『Советское фото』1941年2号 | sf1941-02.txt | https://electro.nekrasovka.ru/books/6176281 | 3周・ネクラーソフ図書館 |
+| 〔公式〕SU46129A1 Грейферный механизм для киносъемочного аппарата | su46129.md | https://patents.google.com/patent/SU46129A1/ru | 3周・Google Patents 発明者検索 |
