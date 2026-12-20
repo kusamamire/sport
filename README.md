@@ -12,3 +12,4 @@
 - [本の構成案（論評・スポルト／アルマズ二部構成）](research/book-structure.md)
 - [本の構成案・再検討版（提示案20章の修正）](research/book-structure-v2.md)
 - [本文案（B5・12pt・約30頁目安）](research/manuscript.md)
+- [本文案の不足情報指摘](research/gap-analysis.md)
