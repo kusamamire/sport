@@ -176,3 +176,34 @@ Classic後期（ロゴ変更後、1万番台）／Спорт-1系（2桁リセ�
 - CameraWorth販売記録20件は番号非公表（Kamerastore・Tamarkinは判読／本文で確定済み）。
 - 試作PK0605–PK0608、Helios-44試作のレンズ番号（GOI試作は3004と確定）。
 - Спорт-1系2桁番号の上限と生産台数。
+
+## 追加分（2026-12-20 第2次収集、上の台帳にない番号だけ）
+
+番号は出典ページの文言による。写真判読はしていない。
+
+| 番号 | 個体・注記 | 出典 |
+|---|---|---|
+| 7190 | Спорт、1936年製とされる（Science Museum Group 2009-5090/211） | https://collection.sciencemuseumgroup.org.uk/objects/co8191667/sport-camera-with-f35-50mm-lens |
+| 14900 | Спорт。Leitz 6・9で同番号（再出品とみられる）。LiveAuctioneers では「case (no. 14900」とあり、ケース番号の可能性も残る。Monetnik の14895とは別個体 | https://www.leitz-auction.com/en/Gomz-Sport/AI-6-23904 ／ https://www.leitz-auction.com/en/GOMZ-Sport-Cnopm/AI-9-27051 ／ https://www.liveauctioneers.com/item/2668459_gomz-sport-cnopm |
+| 20570 | Спорт、€687（Leitz 4 lot 654）。上限「約19,000」をやや超える | https://www.leitz-auction.com/en/Gomz-Sport/AI-4-22400 |
+
+### 誤記の疑いが強い番号（台帳件数に数えない）
+
+| 番号 | 理由 | 出典 |
+|---|---|---|
+| 5864 ／ 58640 | Leitz 11 は 5864（€408）、Leitz 9 lot 765 は 58640。同一個体で片方が誤記とみる。5864 なら通常範囲内 | https://www.leitz-auction.com/en/Gomz-Sport/AI-11-16049 ／ https://www.leitz-auction.com/en/GOMZ-Sport-Cnopm/AI-9-27050 |
+| 129960 | 範囲（〜約2万）を大きく超える。€1,080（Leitz 10 lot 624） | https://www.leitz-auction.com/en/GOMZ-Sport-Cnopm/AI-10-15612 |
+| 584200 | 「Leningrad Sport Version」（Leitz 44 lot 361）。レンズは戦後の Jupiter-8 no. 5321896 | https://www.leitz-auction.com/en/Gomz-Leningrad-Sport-Version/A00700 |
+
+### 試作・交換レンズの追加
+
+| 番号 | 個体・注記 | 出典 |
+|---|---|---|
+| 0009393 | 試作ボディ＋Helios-44 2/5.8cm 試作（Leitz 41 lot 386）。上の「Helios-44試作のレンズ番号」不明を埋める | https://www.leitz-auction.com/en/GOMZ-Sport-prototype-with-Helios-44-2-5.8cm-prototype/AI-41-40897 |
+| 3002 | GOI 2.5/52mm 試作、ボディ無番号、€26,400（Leitz 39 lot 395）。写真判読の3004（lot 360）と同じレンズで、どちらかが誤記の可能性がある | https://leitz-auction.com/en/GOMZ-Sport-GOI-Leningrad-2.5-52mm-prototype/AI-39-39943 |
+| 2 | 望遠 X-1 6.3/13.5cm（Leitz 44 lot 363） | https://www.leitz-auction.com/en/GOMZ-f.-Sport-Camera-X-1-6.3-13.5cm/A00747 |
+
+### 既存番号への出典追加
+
+- 54／233（Gelveta Luxus）：別回の出品ページ（Leitz 42 lot 415、不落札）。 https://www.leitz-auction.com/en/GOMZ-Gelveta-Luxus-prototype/AI-20220121-1128-41269
+- 15819：Гельгар紹介記事の写真説明「Фотоаппарат «Спорт» зав. №15819」。 https://techpeterburg.wixsite.com/website-1/post/%D0%B0%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80-%D0%B3%D0%B5%D0%BB%D1%8C%D0%B3%D0%B0%D1%80-%D0%B8-%D0%BF%D0%B5%D1%80%D0%B2%D1%8B%D0%B9-%D0%B2-%D1%81%D1%81%D1%81%D1%80-%D0%B7%D0%B5%D1%80%D0%BA%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9-%D1%84%D0%BE%D1%82%D0%BE%D0%B0%D0%BF%D0%BF%D0%B0%D1%80%D0%B0%D1%82
