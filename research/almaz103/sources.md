@@ -117,3 +117,13 @@
 - xalmaz「250枚撮り裏蓋」：http://xalmaz.infinityfreeapp.com/fm250.htm
 - sovietcameras.org「Almaz」：https://sovietcameras.org/almaz/
 - 読めなかったもの：photo-escape.ru「Советский Nikon」（Cloudflare で遮断）、mail-archive の PDML 投稿（522 エラー）
+
+## 第7報（F2・X-1 の深掘り）で追加した出典（2026-12-20）
+
+- Алмаз-103 取扱説明書（1982年、xalmaz 転載）：http://xalmaz.infinityfreeapp.com/almaz103.htm
+- Алмаз-102 取扱説明書（1981年、xalmaz 転載）：http://xalmaz.infinityfreeapp.com/almaz102.htm
+- ニコン公式「Debut of Nikon F2」：https://imaging.nikon.com/imaging/information/chronicle/history-f2/
+- Nikon F2 仕様・プリズム・スクリーン・モーター（mir.com.my）：https://www.mir.com.my/rb/photography/hardwares/classics/nikonf2/htmls/spec.htm ／ https://www.mir.com.my/rb/photography/hardwares/classics/nikonf2/prisms/index.htm ／ https://www.mir.com.my/rb/photography/hardwares/classics/nikonf2/screens/index.htm ／ https://www.mir.com.my/rb/photography/hardwares/classics/nikonf2/motordrives/index.htm
+- The Rokkor Files「XK/XM/X-1」1・2ページ：https://www.rokkorfiles.com/XK.html ／ https://www.rokkorfiles.com/XK-2.html
+- Mike Eckman「LOMO Almaz 103 (1979)」：https://www.mikeeckman.com/2023/03/lomo-almaz-103-1979/
+- Paracampo Filho『100 Years of LOMO』第5部74頁（Алмаз-104 の表示）：https://ussrphoto.com/Wiki/Content/files/1602/100YearsLomoPart5.pdf
