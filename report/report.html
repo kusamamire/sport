@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src data:; script-src 'sha256-qpIopZAUK0d2moT6YGJngYODxb6q4qf7ue69/PGa2ks=' 'sha256-3tlz4dZjl8PScsveV75lIZwGvt7QBPp8QpYUCnokdMA=' 'sha256-bVRGxZLPK7PGtAYwUDIklOlMmJ3bQHJs3a6UtTyXmvY='; base-uri 'none'; form-action 'none'"><meta name="format-detection" content="telephone=no"><title>Гельвета と Спорт 抜き書き</title><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500&family=Noto+Serif+JP:wght@400;600&family=Shippori+Mincho:wght@500;700&display=swap"><style>
+:root{--bg:oklch(0.94 0.025 85);--ink:oklch(0.25 0.04 58);--sub:oklch(0.44 0.03 60);--accent:oklch(0.47 0.1 65);--card:oklch(0.98 0.015 88);--line:oklch(0.82 0.03 80);--hit:oklch(0.89 0.06 85);--cork:oklch(0.42 0.055 62);--umbra:oklch(0.08 0.02 50);--glass:oklch(1 0 0);--brass:oklch(0.7 0.09 82);--brass-dark:oklch(0.42 0.06 70);--beni:oklch(0.56 0.19 350);--pin-dark:oklch(0.21 0.03 50);--on-cork:oklch(0.82 0.03 80);--head:"Shippori Mincho","Hiragino Mincho ProN","Yu Mincho",serif;--serif:"Noto Serif JP","Noto Serif SC","Noto Serif KR","Hiragino Mincho ProN","Yu Mincho",serif;color-scheme:light}
+*{box-sizing:border-box}
+html{background:var(--cork)}
+body{margin:0;background-color:var(--cork);background-image:none;background-size:240px 240px;color:var(--ink);
+font-family:var(--serif);line-height:1.85;font-size:16px}
+main{max-width:48rem;margin:0 auto;padding:2.4rem max(14px,env(safe-area-inset-right,0px)) 6rem max(14px,env(safe-area-inset-left,0px))}
+h1,h2,h3,h4{font-family:var(--head);font-weight:700;letter-spacing:.03em}
+/* 1枚の紙。ダッシュボードの札と同じく、板に貼り付いた紙として縁の細い影だけを落とし、上の真ん中を真鍮のピンで留める。
+   下の両角だけ少し反った影を付ける */
+.sheet{position:relative;background-color:var(--bg);background-image:none;color:var(--ink);border-radius:3px;
+padding:2.4rem 2rem 1.6rem;margin:0 0 2.2rem;
+box-shadow:0 1px 0 color-mix(in oklch,var(--glass) 50%,transparent) inset,0 0 0 1px color-mix(in oklch,var(--umbra) 16%,transparent),0 1px 2px color-mix(in oklch,var(--umbra) 45%,transparent)}
+.sheet::before{content:"";position:absolute;top:8px;left:50%;width:16px;height:16px;margin-left:-8px;border-radius:50%;z-index:1;
+background:radial-gradient(circle at 35% 30%,color-mix(in oklch,var(--glass) 80%,transparent),var(--brass) 45%,var(--pin-dark) 100%);
+box-shadow:1px 2px 2px color-mix(in oklch,var(--umbra) 55%,transparent)}
+.sheet::after{content:"";position:absolute;left:3px;right:3px;top:100%;height:9px;pointer-events:none;
+background:radial-gradient(farthest-side at 0 0,color-mix(in oklch,var(--umbra) 50%,transparent),transparent) left top/44px 9px no-repeat,
+radial-gradient(farthest-side at 100% 0,color-mix(in oklch,var(--umbra) 50%,transparent),transparent) right top/44px 9px no-repeat}
+.sheet>:first-child{margin-top:0}
+footer{color:var(--on-cork)}
+@media (max-width:600px){.sheet{padding:2.1rem 1.1rem 1.2rem}main{padding-top:1.6rem}}
+/* 折りたたみの三角は自前で描き、開閉に合わせて回す（ダッシュボードと同じ）。閉じる動きの間（.closing）は閉じた向きへ戻す。
+   解説の1文（details.s）は文そのものを押す行なので三角を付けない */
+details:not(.s)>summary{list-style:none;cursor:pointer}
+details:not(.s)>summary::-webkit-details-marker{display:none}
+details:not(.s)>summary::before{content:"";display:inline-block;width:0;height:0;margin-right:.5em;vertical-align:.08em;border-style:solid;
+border-width:.32em 0 .32em .5em;border-color:transparent transparent transparent currentColor;transition:transform .25s cubic-bezier(.2,.8,.2,1)}
+details[open]:not(.closing)>summary::before{transform:rotate(90deg)}
+@media (prefers-reduced-motion:reduce){details>summary::before{transition:none}}
+/* md の表示 */
+.md h1{font-size:1.45rem;margin:0 0 .6rem}
+.md h2{font-size:1.15rem;margin:2rem 0 .4rem;padding-bottom:.25rem;border-bottom:1px solid var(--line)}
+.md h3{font-size:1.02rem;margin:1.6rem 0 .3rem}.md h4{font-size:.95rem;margin:1.2rem 0 .2rem}
+.md p{margin:.5rem 0}.md ul,.md ol{padding-left:1.3rem;margin:.4rem 0}.md li{margin:.15rem 0;overflow-wrap:anywhere}
+.md li.task{list-style:none;margin-left:-1.3rem}
+.md .box{display:inline-block;width:1.05em;height:1.05em;margin-right:.45em;vertical-align:-.15em;border:1px solid var(--sub);border-radius:3px;text-align:center;line-height:1;font-size:.85em}
+.md .box.on{background:var(--accent);border-color:var(--accent);color:var(--card)}
+.md a{color:var(--accent);overflow-wrap:anywhere}
+.md code{font-family:ui-monospace,"Cascadia Code",monospace;font-size:.82em;background:color-mix(in oklch,var(--line) 45%,transparent);padding:0 .25em;border-radius:3px}
+.md pre{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:.7rem .9rem;overflow:auto;font-size:.8rem;line-height:1.6;max-height:none}
+.md pre code{background:none;padding:0}
+.md blockquote{margin:.6rem 0;padding-left:.9rem;border-left:3px solid var(--accent);color:var(--sub)}
+.md hr{border:0;border-top:1px solid var(--line);margin:1.5rem 0}
+.md .tablewrap{overflow-x:auto;margin:.6rem 0}
+.md table{border-collapse:collapse;font-size:.85rem;min-width:100%}
+.md th,.md td{border-bottom:1px solid var(--line);padding:.3rem .5rem;text-align:left;vertical-align:top;overflow-wrap:anywhere}
+.md th{font-weight:600;color:var(--sub);white-space:nowrap}
+
+html::-webkit-scrollbar{width:10px;height:10px}html::-webkit-scrollbar-track{background:var(--cork)}html::-webkit-scrollbar-corner{background:var(--cork)}html::-webkit-scrollbar-button{display:none;width:0;height:0}html::-webkit-scrollbar-thumb{background:color-mix(in oklch,var(--on-cork) 42%,transparent);border-radius:999px;border:2px solid transparent;background-clip:padding-box}html::-webkit-scrollbar-thumb:hover{background-color:color-mix(in oklch,var(--brass) 70%,var(--on-cork))}html::-webkit-scrollbar-thumb:active{background-color:var(--brass)}.sheet pre::-webkit-scrollbar,.sheet .tablewrap::-webkit-scrollbar{width:8px;height:8px}.sheet pre::-webkit-scrollbar-track,.sheet .tablewrap::-webkit-scrollbar-track{background:transparent}.sheet pre::-webkit-scrollbar-corner,.sheet .tablewrap::-webkit-scrollbar-corner{background:transparent}.sheet pre::-webkit-scrollbar-button,.sheet .tablewrap::-webkit-scrollbar-button{display:none;width:0;height:0}.sheet pre::-webkit-scrollbar-thumb,.sheet .tablewrap::-webkit-scrollbar-thumb{background:color-mix(in oklch,var(--sub) 32%,transparent);border-radius:999px;border:2px solid transparent;background-clip:padding-box}.sheet pre::-webkit-scrollbar-thumb:hover,.sheet .tablewrap::-webkit-scrollbar-thumb:hover{background-color:color-mix(in oklch,var(--sub) 58%,transparent)}@supports not selector(::-webkit-scrollbar){html{scrollbar-width:thin;scrollbar-color:color-mix(in oklch,var(--on-cork) 48%,transparent) var(--cork)}.sheet pre,.sheet .tablewrap{scrollbar-width:thin;scrollbar-color:color-mix(in oklch,var(--sub) 38%,transparent) transparent}}
+@media print{
+@page{margin:14mm 12mm}
+html,body{background:none!important}
+main{max-width:none;padding:0}
+.sheet{background:none!important;box-shadow:none!important;border-radius:0;padding:0!important;margin:0 0 9mm}
+.sheet::before,.sheet::after{display:none!important}
+.imz-hud,.tabs,nav,figure.quote>details{display:none!important}
+.lv>h2.sr{position:static;width:auto;height:auto;overflow:visible;clip:auto;white-space:normal;font-size:1.1rem;margin:0 0 .4rem}
+figure.quote,.quiz,dt,ul.claims li,tr{break-inside:avoid}
+/* 引用は枠と左の線と「原文 N」の札を外し、字下げだけで示す（2026-10-25 ユーザーが「引用は字下げだけにする」を選んだ）。
+   抜き書き・詳細レポートの見た目の指定はこの後ろに来るので、!important で上書きする */
+figure.quote{background:none!important;border:0!important;border-radius:0!important;padding:0 0 0 1.6em!important;margin:.3rem 0 .9rem!important}
+figure.quote blockquote{border-left:0!important;padding-left:0!important}
+figure.quote .tag{border:0!important;padding:0!important}
+.mk{display:none!important}
+h1,h2,h3,h4,dt{break-after:avoid}
+a{color:inherit;text-decoration:none}
+.hit,mark{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+
+h1{font-size:1.6rem;margin:0 0 .5rem}
+h2{font-size:1.2rem;margin:0 0 .4rem}
+.lead{color:var(--sub);margin:.2rem 0}
+.status{display:inline-block;font-size:.8rem;padding:.05rem .55rem;border-radius:99px;border:1px solid var(--accent);color:var(--accent);margin-left:.5rem;vertical-align:middle}
+.status.none{border-style:dashed;color:var(--sub);border-color:var(--sub)}
+.note{color:var(--sub);font-size:.95rem}
+.quote{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:1rem 1.1rem;margin:1rem 0}
+blockquote{margin:0;padding-left:.9rem;border-left:3px solid var(--accent);white-space:pre-wrap}
+.who{font-weight:600;margin-bottom:.4rem}
+.ja{margin:.6rem 0 0;color:var(--sub)}
+.tag{font-size:.75rem;border:1px solid var(--sub);border-radius:4px;padding:0 .3rem;margin-right:.4rem}
+figcaption{margin-top:.6rem;font-size:.8rem;color:var(--sub);display:flex;flex-wrap:wrap;gap:.5rem}
+figcaption a.src{display:inline-flex;align-items:center;gap:.25rem;color:inherit;white-space:nowrap}
+figcaption a.src svg{flex:none}
+code{font-family:ui-monospace,"Cascadia Code",monospace;font-size:.78rem}
+.mark{color:var(--accent)}
+details{margin-top:.5rem;font-size:.8rem}
+summary{cursor:pointer;color:var(--sub)}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:.78rem;line-height:1.6;max-height:22rem;overflow:auto;margin:.4rem 0 0}
+pre span{display:block}
+pre span.hit{background:var(--hit)}
+pre b{display:inline-block;min-width:3em;color:var(--sub);font-weight:400}
+ul.unreached li{margin:.2rem 0}
+footer{margin-top:2rem;font-size:.8rem}
+</style></head>
+<body><main>
+<section class="sheet">
+<h1>Гельвета と Спорт</h1>
+<p class="lead">調べたこと: ソ連の一眼レフ Гельвета と Спорт の設計者・当時の報道・特許情報（ロシア語一次情報を優先）</p>
+<p class="lead">調査を区切った理由: Gear 1 の予算内で全論点に原文が付いたため（当時の報道は一部のみ、本文は未保存）</p>
+</section>
+<section class="sheet"><h2>I2 設計者<span class="status">根拠あり</span></h2>
+<p class="note">4つのロシア語資料がいずれも А.О. Гельгар を設計者として挙げ、量産型の鋳造ボディは ГОМЗ の Рыбников と Постников の設計とロシア語版 Wikipedia が書いている</p>
+<figure class="quote">
+<blockquote lang="ru">Создателем аппарата Спорт является Александр Оскарович Гельгар</blockquote>
+<p class="ja"><span class="tag">訳</span>スポルトの創作者はアレクサンドル・オスカロヴィチ・ゲリガルである。</p>
+<figcaption><code>fotoussr-sport.md:18</code> <a class="src" href="https://fotoussr.ru/cameras/sport/" target="_blank" rel="noopener noreferrer">元のページを開く<svg viewBox="0 0 24 24" width="12" height="12" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></figcaption>
+<details><summary>前後を読む（18〜18行）</summary><pre lang="ru"><span class="hit"><b>18</b> Создателем аппарата Спорт является Александр Оскарович Гельгар, — преподаватель в Военной Электротехнический Академии (ВЭТА) и одновременно сотрудник конструкторского отдела ГОМЗ.</span></pre></details>
+</figure>
+<figure class="quote">
+<blockquote lang="ru">Александр Оскарович Гельгар (1901-1967)</blockquote>
+<p class="ja"><span class="tag">訳</span>アレクサンドル・オスカロヴィチ・ゲリガル（1901〜1967）</p>
+<figcaption><code>techpeterburg-gelgar.md:73</code> <a class="src" href="https://techpeterburg.wixsite.com/website-1/post/%D0%B0%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80-%D0%B3%D0%B5%D0%BB%D1%8C%D0%B3%D0%B0%D1%80-%D0%B8-%D0%BF%D0%B5%D1%80%D0%B2%D1%8B%D0%B9-%D0%B2-%D1%81%D1%81%D1%81%D1%80-%D0%B7%D0%B5%D1%80%D0%BA%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9-%D1%84%D0%BE%D1%82%D0%BE%D0%B0%D0%BF%D0%BF%D0%B0%D1%80%D0%B0%D1%82" target="_blank" rel="noopener noreferrer">元のページを開く<svg viewBox="0 0 24 24" width="12" height="12" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></figcaption>
+<details><summary>前後を読む（73〜73行）</summary><pre lang="ru"><span class="hit"><b>73</b> Александр Оскарович Гельгар (1901-1967)</span></pre></details>
+</figure>
+<figure class="quote">
+<blockquote lang="ru">инженеры ГОМЗ Рыбников и Постников разработали новый вариант камеры с более жёстким литым корпусом</blockquote>
+<p class="ja"><span class="tag">訳</span>ГОМЗ の技師ルィブニコフとポストニコフが、より剛性の高い鋳造ボディの新版を設計した。</p>
+<figcaption><code>ruwiki-sport.md:156</code> <a class="src" href="https://ru.wikipedia.org/wiki/%D0%A1%D0%BF%D0%BE%D1%80%D1%82_(%D1%84%D0%BE%D1%82%D0%BE%D0%B0%D0%BF%D0%BF%D0%B0%D1%80%D0%B0%D1%82)" target="_blank" rel="noopener noreferrer">元のページを開く<svg viewBox="0 0 24 24" width="12" height="12" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></figcaption>
+<details><summary>前後を読む（156〜156行）</summary><pre lang="ru"><span class="hit"><b>156</b> В [1935 году](https://ru.wikipedia.org/wiki/1935_год) инженеры ГОМЗ Рыбников и Постников разработали новый вариант камеры с более жёстким литым корпусом[13][14]. Кроме того, серийный «Спорт» получил стандартный размер кадра 24×36 мм и кассетную зарядку обычной [35-мм киноплёнкой](https://ru.wikipedia.org/wiki/35-мм_киноплёнка) без ракордов[* 1]. Двухметровый отрезок киноплёнки заряжался в специальные кассеты ёмкостью 54 кадра, не совпадающие ни с одним из стандартов тех лет[16][17]. В таком виде «Спорт» выпускался с небольшими изменениями до начала [Великой Отечественной войны](https://ru.wikipedia.org/wiki/Великая_Отечественная_война)[1]. Заводские номера на фотоаппаратах обычно не ставились[* 2], и об общем тираже можно судить только по номерам объективов: около 20 000 экземпляров[8][18].</span></pre></details>
+</figure>
+<figure class="quote">
+<blockquote lang="ru">начальник фото-кино лаборатории Академии А.С. Данский решил изготовить силами своей мастерской 3 экземпляра аппарата</blockquote>
+<p class="ja"><span class="tag">訳</span>アカデミーの写真・映画研究室長 А.С. ダンスキーが自分の工房で3台を製作することにした。</p>
+<figcaption><code>fotoussr-sport.md:32</code> <a class="src" href="https://fotoussr.ru/cameras/sport/" target="_blank" rel="noopener noreferrer">元のページを開く<svg viewBox="0 0 24 24" width="12" height="12" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></figcaption>
+<details><summary>前後を読む（32〜32行）</summary><pre lang="ru"><span class="hit"><b>32</b> Причина появления названия Академии в названии аппарата такова: Руководство ВООМП довольно долго не могло решиться на начало опытного производства, и начальник фото-кино лаборатории Академии А.С. Данский решил изготовить силами своей мастерской 3 экземпляра аппарата. Оценив эту помощь Александр Оскарович назвал аппарат ГельВЭТА.</span></pre></details>
+</figure>
+</section>
+<section class="sheet"><h2>I3 名称「ГельВЭТА」の由来と試作<span class="status">根拠あり</span></h2>
+<p class="note">名称はゲリガルの姓の一部と軍電気技術アカデミー（ВЭТА）の略称を組み合わせたものと3資料が書いている</p>
+<figure class="quote">
+<blockquote lang="ru">Он носил название «ГельВЭТА», составленное из части фамилии изобретателя и аббревиатуры</blockquote>
+<p class="ja"><span class="tag">訳</span>発明者の姓の一部とアカデミーの略称を組み合わせた「ГельВЭТА」という名だった。</p>
+<figcaption><code>ruwiki-sport.md:152</code> <a class="src" href="https://ru.wikipedia.org/wiki/%D0%A1%D0%BF%D0%BE%D1%80%D1%82_(%D1%84%D0%BE%D1%82%D0%BE%D0%B0%D0%BF%D0%BF%D0%B0%D1%80%D0%B0%D1%82)" target="_blank" rel="noopener noreferrer">元のページを開く<svg viewBox="0 0 24 24" width="12" height="12" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></figcaption>
+<details><summary>前後を読む（152〜152行）</summary><pre lang="ru"><span class="hit"><b>152</b> Прототипом «Спорта» был фотоаппарат конструкции инженера Александра Гельгара, первый действующий образец которого был изготовлен им самостоятельно во время работы [кинооператором](https://ru.wikipedia.org/wiki/Кинооператор) на студии «[Туркменфильм](https://ru.wikipedia.org/wiki/Туркменфильм)»[7]. Первый промышленный вариант выпущен в декабре 1934 года[8]. Он носил название «ГельВЭТА», составленное из части фамилии изобретателя и аббревиатуры [Военной электротехнической Академии им. Будённого](https://ru.wikipedia.org/wiki/Военная_электротехническая_академия_имени_С._М._Будённого) ([ВЭТА](https://ru.wikipedia.org/wiki/ВЭТА)), ставшей заказчиком опытной партии в количестве 3 штук[7][9]. Камеры изготовлены с размером кадра 24×38 мм при отсутствующем межкадровым промежутке для возможности [панорамной съёмки](https://ru.wikipedia.org/wiki/Панорамная_фотография)[10][7].</span></pre></details>
+</figure>
+<figure class="quote">
+<blockquote lang="ru">Начало семейству было положено выпуском в декабре 1934 г. камеры «Гельвета», которая впоследствии стала называться «Спорт».</blockquote>
+<p class="ja"><span class="tag">訳</span>この系列は1934年12月の「Гельвета」の製造に始まり、のちに「Спорт」と呼ばれるようになった。</p>
+<figcaption><code>liveviewer-1200.md:67</code> <a class="src" href="https://liveviewer.ru/2015/08/1200-fotoapparatov-sssr-glava-i-fototehnika-obshhego-naznacheniya-leningradskij-gosudarstvennyj-optikomehanicheskij-zavod-gomz-semejstvo-fotokor/" target="_blank" rel="noopener noreferrer">元のページを開く<svg viewBox="0 0 24 24" width="12" height="12" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></figcaption>
+<details><summary>前後を読む（67〜67行）</summary><pre lang="ru"><span class="hit"><b>67</b> Начало семейству было положено выпуском в декабре 1934 г. камеры «Гельвета», которая впоследствии стала называться «Спорт». Это первая в мире зеркальная узкоплёночная камера.</span></pre></details>
+</figure>
+<figure class="quote">
+<blockquote lang="ru">После наложения «вето» на название «Гельвета» модель получила название «Спорт».</blockquote>
+<p class="ja"><span class="tag">訳</span>「Гельвета」という名に拒否が出たため、「Спорт」と名付けられた。</p>
+<figcaption><code>liveviewer-1200.md:103</code> <a class="src" href="https://liveviewer.ru/2015/08/1200-fotoapparatov-sssr-glava-i-fototehnika-obshhego-naznacheniya-leningradskij-gosudarstvennyj-optikomehanicheskij-zavod-gomz-semejstvo-fotokor/" target="_blank" rel="noopener noreferrer">元のページを開く<svg viewBox="0 0 24 24" width="12" height="12" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></figcaption>
+<details><summary>前後を読む（103〜103行）</summary><pre lang="ru"><span class="hit"><b>103</b> После наложения «вето» на название «Гельвета» модель получила название «Спорт». Известны 2 модификации этой модели, различающиеся минимальной выдержкой [затвора](https://liveviewer.ru/2013/11/zatvor-fotokameryi/) и незначительными изменениями конструкции диафрагмы [объектива](https://liveviewer.ru/lenses/). Кроме этого, с середины 1935 г. зарядка камер плёнкой стала осуществляться с помощью специальных металлических кассет. За время производства с 1935 по 1941 гг. было выпущено около 20 000 экземпляров. Хронологичекий порядок выпусков камер модели «Спорт» установить проблематично, так как их нумерация велась только на начальном этапе производства. Номера на объективах во внимание могут быть приняты лишь условно, так как не исключается их взаимозамена.</span></pre></details>
+</figure>
+</section>
+<section class="sheet"><h2>I4 当時の報道<span class="status">一部のみ</span></h2>
+<p class="note">1935年1号と1936年7号の『Советское фото』の記事は後世の資料が紹介しているだけで、誌面の本文は保存できていない</p>
+<figure class="quote">
+<blockquote lang="ru">В июне 1934 года конструктор показал в редакции журнала «Советское фото» работающий прототип своей камеры.</blockquote>
+<p class="ja"><span class="tag">訳</span>1934年6月、設計者は『Советское фото』編集部で動く試作機を見せた。</p>
+<figcaption><code>fotoussr-sport.md:30</code> <a class="src" href="https://fotoussr.ru/cameras/sport/" target="_blank" rel="noopener noreferrer">元のページを開く<svg viewBox="0 0 24 24" width="12" height="12" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></figcaption>
+<details><summary>前後を読む（30〜30行）</summary><pre lang="ru"><span class="hit"><b>30</b> В июне 1934 года конструктор показал в редакции журнала «Советское фото» работающий прототип своей камеры. Камера называлась «ГельВЭТА». Название состоит из первых четырех букв фамилии конструктора «Гель» и сокращенного названия Военной Академии, в которой Александр Оскарович преподавал — «ВЭТА».</span></pre></details>
+</figure>
+<figure class="quote">
+<blockquote lang="ru">представлен публике аппарат был как «зеркальная кинопленочная камера ВООМП»</blockquote>
+<p class="ja"><span class="tag">訳</span>カメラは「ВООМП の映画フィルム用レフカメラ」として公表された。</p>
+<figcaption><code>fotoussr-sport.md:43</code> <a class="src" href="https://fotoussr.ru/cameras/sport/" target="_blank" rel="noopener noreferrer">元のページを開く<svg viewBox="0 0 24 24" width="12" height="12" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></figcaption>
+<details><summary>前後を読む（43〜43行）</summary><pre lang="ru"><span class="hit"><b>43</b> В журнале «Советское фото» №1 за 1935 год (см изображение внизу статьи) состоялась официальная презентация камеры ГельВЭТА и читатели журнала впервые смогли увидеть ее фотографию. Правда, название камеры тогда еще обсуждалось, и потому представлен публике аппарат был как «зеркальная кинопленочная камера ВООМП».</span></pre></details>
+</figure>
+<figure class="quote">
+<blockquote lang="ru">журнал «[Советское фото](https://ru.wikipedia.org/wiki/Советское_фото)» сообщил, что в Ленинграде подготовлено производство «монообъективной зеркалки „Спорт“, рассчитанной на киноплёнку»</blockquote>
+<p class="ja"><span class="tag">訳</span>1936年7月、『Советское фото』はレニングラードで「映画フィルム用の一眼レフ『Спорт』」の生産準備が整ったと報じた。</p>
+<figcaption><code>ruwiki-sport.md:154</code> <a class="src" href="https://ru.wikipedia.org/wiki/%D0%A1%D0%BF%D0%BE%D1%80%D1%82_(%D1%84%D0%BE%D1%82%D0%BE%D0%B0%D0%BF%D0%BF%D0%B0%D1%80%D0%B0%D1%82)" target="_blank" rel="noopener noreferrer">元のページを開く<svg viewBox="0 0 24 24" width="12" height="12" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></figcaption>
+<details><summary>前後を読む（154〜154行）</summary><pre lang="ru"><span class="hit"><b>154</b> После выхода в 1933 году зеркальной VP Exakta для роликовой плёнки [тип-127](https://ru.wikipedia.org/wiki/Фотоплёнка_тип-127), фотоаппаратом Гельгара заинтересовались на ГОМЗ. В июле [1936 года](https://ru.wikipedia.org/wiki/1936_год) журнал «[Советское фото](https://ru.wikipedia.org/wiki/Советское_фото)» сообщил, что в Ленинграде подготовлено производство «монообъективной зеркалки „Спорт“, рассчитанной на киноплёнку»[11][12]. Установочная партия в количестве 300 штук выпущена уже под этим названием и с кадром 24×38 мм. От более поздних аппаратов крупносерийного выпуска первые отличались бескассетной зарядкой с защитными [ракордами](https://ru.wikipedia.org/wiki/Ракорд), и штампованным корпусом прямоугольной формы. Эту версию коллекционеры называют между собой «Гельвета» для устранения путаницы[7][9].</span></pre></details>
+</figure>
+<figure class="quote">
+<blockquote lang="ru">Д. Бунимович. [Камера «Спорт»](http://www.photohistory.ru/Sport-camera.html)</blockquote>
+<p class="ja"><span class="tag">訳</span>Д. ブニモヴィチ「カメラ『Спорт』」（『Советское фото』1936年7号 41〜42頁）</p>
+<figcaption><code>ruwiki-sport.md:247</code> <a class="src" href="https://ru.wikipedia.org/wiki/%D0%A1%D0%BF%D0%BE%D1%80%D1%82_(%D1%84%D0%BE%D1%82%D0%BE%D0%B0%D0%BF%D0%BF%D0%B0%D1%80%D0%B0%D1%82)" target="_blank" rel="noopener noreferrer">元のページを開く<svg viewBox="0 0 24 24" width="12" height="12" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></figcaption>
+<details><summary>前後を読む（247〜247行）</summary><pre lang="ru"><span class="hit"><b>247</b> Д. Бунимович. [Камера «Спорт»](http://www.photohistory.ru/Sport-camera.html) (рус.) // «[Советское фото](https://ru.wikipedia.org/wiki/Советское_фото)» : журнал. — 1936. — № 7. — С. 41—42. — [ISSN](https://ru.wikipedia.org/wiki/Международный_стандартный_серийный_номер) [0371-4284](https://www.worldcat.org/search?fq=x0:jrnl&amp;q=n2:0371-4284).</span></pre></details>
+</figure>
+</section>
+<section class="sheet"><h2>I5 特許（発明者証）<span class="status">根拠あり</span></h2>
+<p class="note">Google Patents の書誌では、ゲリガルの主証 SU38862 は1931年10月16日出願・1934年9月30日公告、従属の SU41840 は1934年4月28日出願・1935年2月28日公告。Google は出願日を推定値と断っている</p>
+<figure class="quote">
+<blockquote lang="ru"># SU38862A1 - Катушечна зеркальна камера</blockquote>
+<p class="ja"><span class="tag">訳</span>SU38862A1「巻枠式レフカメラ」（原文の OCR は я が欠落）</p>
+<figcaption><code>su38862.md:1</code> <a class="src" href="https://patents.google.com/patent/SU38862A1/ru" target="_blank" rel="noopener noreferrer">元のページを開く<svg viewBox="0 0 24 24" width="12" height="12" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></figcaption>
+<details><summary>前後を読む（1〜1行）</summary><pre lang="ru"><span class="hit"><b>1</b> # SU38862A1 - Катушечна зеркальна камера</span></pre></details>
+</figure>
+<figure class="quote">
+<blockquote lang="ru">Предлагаема зеркальна камера предназначена дл съемки на перфорированной кинопленке.</blockquote>
+<p class="ja"><span class="tag">訳</span>本レフカメラは有孔映画フィルムでの撮影用である。</p>
+<figcaption><code>su38862.md:120</code> <a class="src" href="https://patents.google.com/patent/SU38862A1/ru" target="_blank" rel="noopener noreferrer">元のページを開く<svg viewBox="0 0 24 24" width="12" height="12" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></figcaption>
+<details><summary>前後を読む（120〜120行）</summary><pre lang="ru"><span class="hit"><b>120</b> Предлагаема зеркальна камера предназначена дл съемки на перфорированной кинопленке. Сущность нзобретеав заключаетс в конструкции особого аатвора. составленного из двух жестких шторок и снабженного приспособлением дл регулировани ширины щели с целью получени той или иной длительности экспозвцни.</span></pre></details>
+</figure>
+<figure class="quote">
+<blockquote lang="ru">Сущность нзобретеав заключаетс в конструкции особого аатвора. составленного из двух жестких шторок</blockquote>
+<p class="ja"><span class="tag">訳</span>発明の要点は、2枚の硬いシャッター幕からなる特殊なシャッターの構造にある。</p>
+<figcaption><code>su38862.md:120</code> <a class="src" href="https://patents.google.com/patent/SU38862A1/ru" target="_blank" rel="noopener noreferrer">元のページを開く<svg viewBox="0 0 24 24" width="12" height="12" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></figcaption>
+<details><summary>前後を読む（120〜120行）</summary><pre lang="ru"><span class="hit"><b>120</b> Предлагаема зеркальна камера предназначена дл съемки на перфорированной кинопленке. Сущность нзобретеав заключаетс в конструкции особого аатвора. составленного из двух жестких шторок и снабженного приспособлением дл регулировани ширины щели с целью получени той или иной длительности экспозвцни.</span></pre></details>
+</figure>
+<figure class="quote">
+<blockquote lang="ru">Насто щее предложение представл ет собой дальнейшее развитие устройства затвора, описанного в основном авторском свидетельстве № 38862.</blockquote>
+<p class="ja"><span class="tag">訳</span>本提案は、主発明者証 No.38862 に記したシャッター機構をさらに発展させたものである。</p>
+<figcaption><code>su41840.md:136</code> <a class="src" href="https://patents.google.com/patent/SU41840A1/ru" target="_blank" rel="noopener noreferrer">元のページを開く<svg viewBox="0 0 24 24" width="12" height="12" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></figcaption>
+<details><summary>前後を読む（136〜136行）</summary><pre lang="ru"><span class="hit"><b>136</b> Насто щее предложение представл ет собой дальнейшее развитие устройства затвора, описанного в основном авторском свидетельстве № 38862.</span></pre></details>
+</figure>
+<figure class="quote">
+<blockquote lang="ru"># SU114106A1 - Фотозатвор обтюраторного типа</blockquote>
+<p class="ja"><span class="tag">訳</span>SU114106A1「オブチュレーター型写真シャッター」（1957年、のちの Киев-10 の扇形シャッター）</p>
+<figcaption><code>su114106.md:1</code> <a class="src" href="https://patents.google.com/patent/SU114106A1/ru" target="_blank" rel="noopener noreferrer">元のページを開く<svg viewBox="0 0 24 24" width="12" height="12" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></figcaption>
+<details><summary>前後を読む（1〜1行）</summary><pre lang="ru"><span class="hit"><b>1</b> # SU114106A1 - Фотозатвор обтюраторного типа</span></pre></details>
+</figure>
+<figure class="quote">
+<blockquote lang="ru">Александр Гельгар в 1958 году запатентовал фокальный затвор с жёсткими металлическими шторками</blockquote>
+<p class="ja"><span class="tag">訳</span>ゲリガルは1958年に硬い金属幕のフォーカルプレーンシャッターの特許を取った。</p>
+<figcaption><code>ruwiki-focal.md:209</code> <a class="src" href="https://ru.wikipedia.org/wiki/%D0%9E%D0%B1%D1%82%D1%8E%D1%80%D0%B0%D1%82%D0%BE%D1%80%D0%BD%D1%8B%D0%B9_%D0%B7%D0%B0%D1%82%D0%B2%D0%BE%D1%80" target="_blank" rel="noopener noreferrer">元のページを開く<svg viewBox="0 0 24 24" width="12" height="12" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></figcaption>
+<details><summary>前後を読む（209〜209行）</summary><pre lang="ru"><span class="hit"><b>209</b> Конструктор [ГОИ им. С.И. Вавилова](https://ru.wikipedia.org/wiki/ГОИ_им._С.И._Вавилова) Александр Гельгар в 1958 году запатентовал фокальный затвор с жёсткими металлическими шторками[86][87]. Отправной точкой конструкции стал обтюраторный затвор[* 10]. Многослойные секторные шторки затвора, как и обтюратор, поворачивались вокруг общей оси, что позволяло им складываться в сравнительно узкий пакет или раскладываться в виде веера[52]. Такое устройство технологичнее ламельного затвора, поскольку исключает сложный в изготовлении [параллелограммный рычажный механизм](https://ru.wikipedia.org/wiki/Параллелограммный_механизм) перемещения шторок. Впервые такой затвор использован в опытных образцах зеркального фотоаппарата в 1961 году[87], а с середины 1960-х годов устанавливался в серийных зеркальных камерах «[Киев-10](https://ru.wikipedia.org/wiki/Киев-10)» и «[Киев-15](https://ru.wikipedia.org/wiki/Киев-15)»[48].</span></pre></details>
+</figure>
+</section>
+<section class="sheet"><h2>I6 生産数と時期<span class="status">根拠あり</span></h2>
+<p class="note">資料ごとに数字が違うので「資料間の食い違い」に並べた</p>
+<figure class="quote">
+<blockquote lang="ru">В течение 1935-36 годов было выпущено всего 300 аппаратов.</blockquote>
+<p class="ja"><span class="tag">訳</span>1935〜36年の生産はわずか300台だった。</p>
+<figcaption><code>fotoussr-sport.md:59</code> <a class="src" href="https://fotoussr.ru/cameras/sport/" target="_blank" rel="noopener noreferrer">元のページを開く<svg viewBox="0 0 24 24" width="12" height="12" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></figcaption>
+<details><summary>前後を読む（59〜59行）</summary><pre lang="ru"><span class="hit"><b>59</b> В течение 1935-36 годов было выпущено всего 300 аппаратов.</span></pre></details>
+</figure>
+<figure class="quote">
+<blockquote lang="ru">до середины 1938 года было выпущено всего лишь 100 камер новой модели «Спорта»</blockquote>
+<p class="ja"><span class="tag">訳</span>1938年半ばまでに新型「Спорт」は100台しか作られなかった。</p>
+<figcaption><code>techpeterburg-gelgar.md:99</code> <a class="src" href="https://techpeterburg.wixsite.com/website-1/post/%D0%B0%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80-%D0%B3%D0%B5%D0%BB%D1%8C%D0%B3%D0%B0%D1%80-%D0%B8-%D0%BF%D0%B5%D1%80%D0%B2%D1%8B%D0%B9-%D0%B2-%D1%81%D1%81%D1%81%D1%80-%D0%B7%D0%B5%D1%80%D0%BA%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9-%D1%84%D0%BE%D1%82%D0%BE%D0%B0%D0%BF%D0%BF%D0%B0%D1%80%D0%B0%D1%82" target="_blank" rel="noopener noreferrer">元のページを開く<svg viewBox="0 0 24 24" width="12" height="12" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></figcaption>
+<details><summary>前後を読む（99〜99行）</summary><pre lang="ru"><span class="hit"><b>99</b> Интересно отметить, что до середины 1938 года было выпущено всего лишь 100 камер новой модели «Спорта» (приблизительный интервал заводских номеров на объективе №350 - №450, минимальное значение диафрагмы «16»). Такой незначительный выпуск камер - результат того, что цеху № 8 завода «ГОМЗ» приходилось постоянно решать сложнейшие технические и технологические задачи, менять конструкцию отдельных узлов и одновременно готовить квалифицированные кадры.</span></pre></details>
+</figure>
+</section>
+<section class="sheet"><h2>食い違い: 総生産数</h2>
+<figure class="quote">
+<div class="who">ロシア語版 Wikipedia</div>
+<blockquote lang="ru">об общем тираже можно судить только по номерам объективов: около 20 000 экземпляров</blockquote>
+<p class="ja"><span class="tag">訳</span>総数はレンズ番号から推定するしかなく、約2万台。</p>
+<figcaption><code>ruwiki-sport.md:156</code> <a class="src" href="https://ru.wikipedia.org/wiki/%D0%A1%D0%BF%D0%BE%D1%80%D1%82_(%D1%84%D0%BE%D1%82%D0%BE%D0%B0%D0%BF%D0%BF%D0%B0%D1%80%D0%B0%D1%82)" target="_blank" rel="noopener noreferrer">元のページを開く<svg viewBox="0 0 24 24" width="12" height="12" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></figcaption>
+<details><summary>前後を読む（156〜156行）</summary><pre lang="ru"><span class="hit"><b>156</b> В [1935 году](https://ru.wikipedia.org/wiki/1935_год) инженеры ГОМЗ Рыбников и Постников разработали новый вариант камеры с более жёстким литым корпусом[13][14]. Кроме того, серийный «Спорт» получил стандартный размер кадра 24×36 мм и кассетную зарядку обычной [35-мм киноплёнкой](https://ru.wikipedia.org/wiki/35-мм_киноплёнка) без ракордов[* 1]. Двухметровый отрезок киноплёнки заряжался в специальные кассеты ёмкостью 54 кадра, не совпадающие ни с одним из стандартов тех лет[16][17]. В таком виде «Спорт» выпускался с небольшими изменениями до начала [Великой Отечественной войны](https://ru.wikipedia.org/wiki/Великая_Отечественная_война)[1]. Заводские номера на фотоаппаратах обычно не ставились[* 2], и об общем тираже можно судить только по номерам объективов: около 20 000 экземпляров[8][18].</span></pre></details>
+</figure>
+<figure class="quote">
+<div class="who">fotoussr.ru（И. アリソフ）</div>
+<blockquote lang="ru">Всего за период с 1935 по 1940 год было выпущено около 19 тыс. экземпляров Спорт всех разновидностей.</blockquote>
+<p class="ja"><span class="tag">訳</span>1935〜1940年に全型で約1万9千台。</p>
+<figcaption><code>fotoussr-sport.md:76</code> <a class="src" href="https://fotoussr.ru/cameras/sport/" target="_blank" rel="noopener noreferrer">元のページを開く<svg viewBox="0 0 24 24" width="12" height="12" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></figcaption>
+<details><summary>前後を読む（76〜76行）</summary><pre lang="ru"><span class="hit"><b>76</b> Всего за период с 1935 по 1940 год было выпущено около 19 тыс. экземпляров Спорт всех разновидностей. Аппарат сейчас достаточно редкий.</span></pre></details>
+</figure>
+<figure class="quote">
+<div class="who">liveviewer.ru（『1200 фотоаппаратов СССР』）</div>
+<blockquote lang="ru">Фотокамеры семейства производились в 1935— 1941 гг. За этот период выпущено около 20 000 экземпляров.</blockquote>
+<p class="ja"><span class="tag">訳</span>1935〜1941年に約2万台。</p>
+<figcaption><code>liveviewer-1200.md:83</code> <a class="src" href="https://liveviewer.ru/2015/08/1200-fotoapparatov-sssr-glava-i-fototehnika-obshhego-naznacheniya-leningradskij-gosudarstvennyj-optikomehanicheskij-zavod-gomz-semejstvo-fotokor/" target="_blank" rel="noopener noreferrer">元のページを開く<svg viewBox="0 0 24 24" width="12" height="12" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></figcaption>
+<details><summary>前後を読む（83〜83行）</summary><pre lang="ru"><span class="hit"><b>83</b> Фотокамеры семейства производились в 1935— 1941 гг. За этот период выпущено около 20 000 экземпляров. Номера на корпусах камер не ставились, и о нумерации можно судить только по номерам объективов.</span></pre></details>
+</figure>
+</section>
+<section class="sheet"><h2>食い違い: ゲリガルの所属</h2>
+<figure class="quote">
+<div class="who">techpeterburg</div>
+<blockquote lang="ru">Преподавал в Военной Электротехнический Академии (ВЭТА), был сотрудником конструкторского отдела ГОМЗ.</blockquote>
+<p class="ja"><span class="tag">訳</span>ВЭТА で教え、ГОМЗ 設計部の職員だった。</p>
+<figcaption><code>techpeterburg-gelgar.md:89</code> <a class="src" href="https://techpeterburg.wixsite.com/website-1/post/%D0%B0%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80-%D0%B3%D0%B5%D0%BB%D1%8C%D0%B3%D0%B0%D1%80-%D0%B8-%D0%BF%D0%B5%D1%80%D0%B2%D1%8B%D0%B9-%D0%B2-%D1%81%D1%81%D1%81%D1%80-%D0%B7%D0%B5%D1%80%D0%BA%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9-%D1%84%D0%BE%D1%82%D0%BE%D0%B0%D0%BF%D0%BF%D0%B0%D1%80%D0%B0%D1%82" target="_blank" rel="noopener noreferrer">元のページを開く<svg viewBox="0 0 24 24" width="12" height="12" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></figcaption>
+<details><summary>前後を読む（89〜89行）</summary><pre lang="ru"><span class="hit"><b>89</b> В начале 1930-х работал в Ленинграде во Всесосоюзном объединении оптико-механической промышленности, куда был направлен как конструктор зеркального фотоаппарата. Преподавал в Военной Электротехнический Академии (ВЭТА), был сотрудником конструкторского отдела ГОМЗ. Конструктор камеры «Спорт/ГельВЭТА», изобретение вошло в историю как одна из первых двух зеркальных камер в мире, работающих на кинопленке.</span></pre></details>
+</figure>
+<figure class="quote">
+<div class="who">ロシア語版 Wikipedia「Фокальный затвор」</div>
+<blockquote lang="ru">Конструктор [ГОИ им. С.И. Вавилова](https://ru.wikipedia.org/wiki/ГОИ_им._С.И._Вавилова) Александр Гельгар</blockquote>
+<p class="ja"><span class="tag">訳</span>ГОИ（国立光学研究所）の設計者アレクサンドル・ゲリガル</p>
+<figcaption><code>ruwiki-focal.md:209</code> <a class="src" href="https://ru.wikipedia.org/wiki/%D0%9E%D0%B1%D1%82%D1%8E%D1%80%D0%B0%D1%82%D0%BE%D1%80%D0%BD%D1%8B%D0%B9_%D0%B7%D0%B0%D1%82%D0%B2%D0%BE%D1%80" target="_blank" rel="noopener noreferrer">元のページを開く<svg viewBox="0 0 24 24" width="12" height="12" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></figcaption>
+<details><summary>前後を読む（209〜209行）</summary><pre lang="ru"><span class="hit"><b>209</b> Конструктор [ГОИ им. С.И. Вавилова](https://ru.wikipedia.org/wiki/ГОИ_им._С.И._Вавилова) Александр Гельгар в 1958 году запатентовал фокальный затвор с жёсткими металлическими шторками[86][87]. Отправной точкой конструкции стал обтюраторный затвор[* 10]. Многослойные секторные шторки затвора, как и обтюратор, поворачивались вокруг общей оси, что позволяло им складываться в сравнительно узкий пакет или раскладываться в виде веера[52]. Такое устройство технологичнее ламельного затвора, поскольку исключает сложный в изготовлении [параллелограммный рычажный механизм](https://ru.wikipedia.org/wiki/Параллелограммный_механизм) перемещения шторок. Впервые такой затвор использован в опытных образцах зеркального фотоаппарата в 1961 году[87], а с середины 1960-х годов устанавливался в серийных зеркальных камерах «[Киев-10](https://ru.wikipedia.org/wiki/Киев-10)» и «[Киев-15](https://ru.wikipedia.org/wiki/Киев-15)»[48].</span></pre></details>
+</figure>
+</section>
+<section class="sheet"><h2>届かなかったもの</h2><ul class="unreached"><li>『Советское фото』1935年1号（「зеркальная кинопленочная камера ВООМП」の紹介）の誌面本文</li><li>Д. ブニモヴィチ「Камера «Спорт»」（『Советское фото』1936年7号）。photohistory.ru の転載は WebFetch で読めたが、この環境から photohistory.ru の名前解決ができず原文を保存できなかった</li><li>Г. アブラーモフ「Этапы развития советского фотоаппаратостроения」（photohistory.ru）。発明者証の番号を №38852 と書いているが、保存できず照合していない</li><li>Жан Лу Принсель「Таинственный «Спорт»」（『Советское фото』1991年1号）</li><li>РОСФОТО の論集『Фотография. Изображение. Документ』9号（rosphoto.org の証明書期限切れで取得せず）</li><li>photolubitel.com の ВООМП 情報速報 No.5、kosmofoto.com、web.archive.org（接続許可の2回目が失敗）</li></ul></section>
+<footer>imozuru の抜き書き・原文はこのページと同じ場所の sources/</footer>
+</main><script>(function(){var RM=matchMedia('(prefers-reduced-motion:reduce)');document.querySelectorAll('details').forEach(function(d){var s=d.querySelector('summary'),an=null;if(!s||!d.animate)return;s.addEventListener('click',function(e){if(RM.matches)return;e.preventDefault();var h0=d.offsetHeight;if(an)an.cancel();var cs=getComputedStyle(d),pad=parseFloat(cs.paddingTop)+parseFloat(cs.paddingBottom)+parseFloat(cs.borderTopWidth)+parseFloat(cs.borderBottomWidth);d.style.overflow='hidden';if(!d.open||d.classList.contains('closing')){d.classList.remove('closing');d.open=true;var h1=d.offsetHeight;an=d.animate([{height:h0+'px'},{height:h1+'px'}],{duration:Math.min(420,200+Math.abs(h1-h0)*.3),easing:'cubic-bezier(.33,1,.68,1)'});an.onfinish=function(){an=null;d.style.overflow=''}}else{d.classList.add('closing');an=d.animate([{height:h0+'px'},{height:(s.offsetHeight+pad)+'px'}],{duration:240,easing:'cubic-bezier(.65,0,.35,1)'});an.onfinish=function(){an=null;d.open=false;d.classList.remove('closing');d.style.overflow=''}}})})})();</script><script>(function(){var opened=[];addEventListener('beforeprint',function(){document.querySelectorAll('details.s:not([open]),details.ans:not([open]),ol.notes>li>details:not([open]),details.level:not([open]),details.sq:not([open]),details.threat:not([open]),details.banner-disclosures:not([open])').forEach(function(d){d.open=true;opened.push(d)})});addEventListener('afterprint',function(){opened.forEach(function(d){d.open=false});opened=[]})})();</script><script>(function(){if(window.parent===window)return;var on=false,mode='',x0=0,y0=0,top=false;function post(o){o.imz='touch';parent.postMessage(o,'*')}function send(k,e){var p=e.changedTouches[0];post({type:k,x:p.clientX,y:p.clientY})}addEventListener('touchstart',function(e){var w=e.target.closest&&e.target.closest('.tablewrap,pre');on=e.touches.length===1&&!(w&&w.scrollWidth>w.clientWidth);mode='';top=scrollY<=0;if(on){x0=e.touches[0].clientX;y0=e.touches[0].clientY;send('down',e)}},{passive:true});addEventListener('touchmove',function(e){if(!on)return;var p=e.touches[0],dx=p.clientX-x0,dy=p.clientY-y0;if(!mode&&Math.hypot(dx,dy)>=10){mode=top&&dy>0&&Math.abs(dy)>Math.abs(dx)?'pull':'free';if(mode==='pull')y0=p.clientY}if(mode==='pull'){if(e.cancelable)e.preventDefault();post({type:'pull',dy:p.clientY-y0})}else send('move',e)},{passive:false});function up(e){if(!on)return;on=false;if(mode==='pull')post({type:'pullend'});else send('up',e)}addEventListener('touchend',up,{passive:true});addEventListener('touchcancel',up,{passive:true})})();</script></body></html>

@@ -1,0 +1,27 @@
+# map: Гельвета と Спорт
+
+問い: ソ連の一眼レフ Гельвета と Спорт の設計者・当時の報道・特許情報は何か（ロシア語一次情報を優先）
+題: Гельвета と Спорт
+読み: それん いちがんれふ せっけいしゃ とうじ ほうどう とっきょ じょうほう
+最初の検索語: "Гельвета" фотоаппарат
+
+## 調査の論点
+- [x] I1 この分野の知見はどこに集まっているか（媒体・言語圏） — ロシア語の個人研究サイトとロシア語版 Wikipedia
+- [x] I2 誰が設計したか — fotoussr-sport.md:18
+- [x] I3 名称 ГельВЭТА の由来と試作 — ruwiki-sport.md:152
+- [ ] I4 当時（1930年代）の報道 — fotoussr-sport.md:43（誌面本文は未保存）
+- [x] I5 特許（発明者証） — su38862.md、su41840.md、su114106.md
+- [x] I6 生産数と時期 — fotoussr-sport.md:59
+
+## 原文（sources/）
+| 論文・資料 | ファイル | 元の URL | どこから来たか（周・動き） |
+|---|---|---|---|
+| 〔まとめ〕ロシア語版 Wikipedia「Спорт (фотоаппарат)」 | ruwiki-sport.md | https://ru.wikipedia.org/wiki/%D0%A1%D0%BF%D0%BE%D1%80%D1%82_(%D1%84%D0%BE%D1%82%D0%BE%D0%B0%D0%BF%D0%BF%D0%B0%D1%80%D0%B0%D1%82) | 0周・検索 |
+| 〔まとめ〕И. Арисов「Фотоаппарат Спорт (ГельВЭТА, Гельвета) обзор」 | fotoussr-sport.md | https://fotoussr.ru/cameras/sport/ | 0周・検索 |
+| 〔まとめ〕「Александр Гельгар и первый в СССР зеркальный фотоаппарат」 | techpeterburg-gelgar.md | https://techpeterburg.wixsite.com/website-1/post/%D0%B0%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80-%D0%B3%D0%B5%D0%BB%D1%8C%D0%B3%D0%B0%D1%80-%D0%B8-%D0%BF%D0%B5%D1%80%D0%B2%D1%8B%D0%B9-%D0%B2-%D1%81%D1%81%D1%81%D1%80-%D0%B7%D0%B5%D1%80%D0%BA%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9-%D1%84%D0%BE%D1%82%D0%BE%D0%B0%D0%BF%D0%BF%D0%B0%D1%80%D0%B0%D1%82 | 0周・検索 |
+| 〔まとめ〕「Фотоаппараты "Гельвета" и Спорт — 1200 фотоаппаратов СССР」 | liveviewer-1200.md | https://liveviewer.ru/2015/08/1200-fotoapparatov-sssr-glava-i-fototehnika-obshhego-naznacheniya-leningradskij-gosudarstvennyj-optikomehanicheskij-zavod-gomz-semejstvo-fotokor/ | 0周・検索 |
+| 〔公式〕SU38862A1 Катушечная зеркальная камера（А.О. Гельгар） | su38862.md | https://patents.google.com/patent/SU38862A1/ru | 1周・SU41840 本文の参照 |
+| 〔公式〕SU41840A1 Катушечная зеркальная камера для съемки на кинопленке | su41840.md | https://patents.google.com/patent/SU41840A1/ru | 1周・Google Patents 発明者検索 |
+| 〔公式〕SU114106A1 Фотозатвор обтюраторного типа | su114106.md | https://patents.google.com/patent/SU114106A1/ru | 1周・ruwiki 注 |
+| 〔まとめ〕ロシア語版 Wikipedia「Фокальный затвор」 | ruwiki-focal.md | https://ru.wikipedia.org/wiki/%D0%9E%D0%B1%D1%82%D1%8E%D1%80%D0%B0%D1%82%D0%BE%D1%80%D0%BD%D1%8B%D0%B9_%D0%B7%D0%B0%D1%82%D0%B2%D0%BE%D1%80 | 1周・検索 |
+| 〔まとめ〕ロシア語版 Wikipedia「Киев-10」 | ruwiki-kiev10.md | https://ru.wikipedia.org/wiki/%D0%9A%D0%B8%D0%B5%D0%B2-10 | 1周・検索 |
