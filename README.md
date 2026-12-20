@@ -6,4 +6,5 @@
 - [「ゲリヴェータ／スポーツ」とゲリガル](research/gelveta-sport/README.md)
   - [第5報：『Советское фото』ロシア語原本 1934〜41年](research/gelveta-sport/addendum4.md)
   - [第6報：発売と利用者の記事、周辺人物の再探索](research/gelveta-sport/addendum5.md)
+  - [第7報：Гельвета／Спортのボディ刻印シリアル番号](research/gelveta-sport/addendum6.md)
 - [第7報：Gelveta／Sportのレンズ番号一覧（20巡調査）](research/gelveta-sport/serial-numbers.md)
