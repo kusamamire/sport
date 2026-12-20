@@ -10,3 +10,4 @@
 - [第7報：Gelveta／Sportのレンズ番号一覧（20巡調査）](research/gelveta-sport/serial-numbers.md)
 - [本のプロット案20個（スポルト→アルマズ）](research/book-plot-20.md)
 - [本の構成案（論評・スポルト／アルマズ二部構成）](research/book-structure.md)
+- [本の構成案・再検討版（提示案20章の修正）](research/book-structure-v2.md)
