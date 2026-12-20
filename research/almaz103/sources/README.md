@@ -13,6 +13,18 @@
 - SU1413578A1：<https://patents.google.com/patent/SU1413578A1/ru>
 - SU934823A1の公報PDF：<https://patentimages.storage.googleapis.com/e2/45/39/e62568b5b712e7/SU934823A1.pdf>
 - SU1190340A1：<https://patents.google.com/patent/SU1190340A1/ru>
+- SU1267342A1（フィルム送り・二重露光防止、Х-5827名義）：<https://patents.google.com/patent/SU1267342A1/ru>
+- Х-5827とArsenalの対応を調べる補助資料：<https://oboron-prom.ru/index.php?do=static&news_page=47&page=predpriyatiya-351-400>
+- 1987年「Главных конструкторов」評議会決定のアーカイブ項目：<https://www.zenitcamera.com/archive/misc/counsil-solution-1987.html>
+- 『Советское фото』1991年第8–9号・第10号の103修理記事の書誌索引：<https://n-t.ru/ii/ft/r1011.htm>
+- 現代の修理解説（著者が配布案内するページ）：<https://fotoussr.ru/articles/almaz-103-repair/>
+- A. Avdoninのフルネームを記す後年のカメラ史記事：<https://foranganda.ru/%D1%83%D1%82%D0%B5%D1%80%D1%8F%D0%BD%D0%BD%D1%8B%D0%B9-%D0%B0%D0%BB%D0%BC%D0%B0%D0%B7/>
+- LOMO Sokol史におけるA. P. Avdoninの記載：<https://www.mikeeckman.com/sovietcams/index38b1.html>
+- 1985–86年とされる103個体の収蔵記録：<https://www.ussrcameras.ru/catalog/563>
+
+## 追加調査の範囲
+
+追加調査では、当時記事の書誌、1988年座談会再録、仕様書、工場系譜を補助する後年資料、特許公報、1991年の修理記事索引を照合しました。根拠の強さは一様ではありません。原誌の本文を再録で確認したもの、索引で掲載事実のみ確認したもの、収集家・技術者の後年解説による推定を、報告書と個別カードで区別しています。特に1987年評議会決定ページはアーカイブの項目としてリンクし、原決定本文の全内容を確認した資料としては扱っていません。
 
 ## 原本をリポジトリに複製していない理由
 
