@@ -1,7 +1,7 @@
 # Гельвета／Спорт レンズ・シリアル番号台帳（2026-12-20収集）
 
 インターネット上の出品・オークション・コレクターサイト・フォーラムから、
-レンズ輪の番号が明記された個体を集めた。重複を除く**46件**。番号順。
+レンズ輪の番号が明記された個体を集めた。重複を除く**58件**（うち写真判読による追加12件）＋試作レンズ1件。番号順。
 
 ## 前提と注意
 
@@ -28,18 +28,21 @@
 
 ## 台帳
 
-取得方法は特記なきものはすべて出品文・キャプションのテキスト。
-写真から判読できたのは2896の1件のみ。
+取得方法は特記なきものは出品文・キャプションのテキスト。
+「写真判読」と記したものは画像を拡大してレンズ輪を読んだもの（確度はいずれも高）。
 
 | レンズ番号 | 型式・特徴 | 年代主張 | 価格・日付 | 出典 |
 |---|---|---|---|---|
+| 29 | **Спорт-1**（前面に「Спорт-1」「ГОМЗ」刻印、最速1/300、2桁リセット系列） | 1940年頃の系 | 写真判読 | https://fotoussr.ru/cameras/sport/ ／画像 https://fotoussr.ru/wp-content/uploads/2020/02/inhnr813635.jpg |
 | 37 | Спорт-1系（PK0675、最速1/300、2桁番号） | — | 私蔵 | https://www.mikeeckman.com/sovietcams/indexbe96.html |
 | 95 | Спорт | 「記録上最古級」 | £418、1993-07-08 Christie's | https://www.christies.com/en/lot/lot-3629217 |
 | 135 | **Гельвета初期型**（PK0610） | 1934–35期 | 私蔵（Alexey Nikitin） | https://www.mikeeckman.com/sovietcams/indexbe96.html |
 | 331 | Спорт | — | Christie's | https://www.christies.com/lot/cnopm-sport-camera-556916/?intObjectID=556916&lid=1 |
+| 314 | 銀色天板の初期型（ГОМЗ刻印あり）。Classic開始「約320」説の直下 | — | 写真判読 | https://fotoussr.ru/cameras/sport/ ／画像 https://fotoussr.ru/wp-content/uploads/2020/02/itcj9r13634.jpg |
 | 774 | Спорт初期型（PK0635） | 1936/37 | $3,599.99、Ace Photo販売中 | https://acephoto.net/pre-owned-gomz-sport-pk0635/ |
 | 1185 | Спорт初期型（PK0633、全黒） | — | 私蔵 | https://www.mikeeckman.com/sovietcams/indexbe96.html |
 | 1344 | Спорт（純正ケース付き） | 1936–41 | £812、2023-07-19 Flints lot 103。仏フォーラム所有者報告も同一番号 | https://www.flintsauctions.com/auction/lot/lot-103---a-gomz-sport-cnopm-camera/?lot=24250&so=0&st=&sto=0&au=60&ef=&et=&ic=False&sd=1&pp=50&pn=3&g=-1 ／ http://www.collection-appareils.fr/phpBB3/viewtopic.php?p=231444 |
+| 1277 | Спорт（ИНДУСТАР10表記、絞り16まで、レンズ180°回転状態） | — | £1,099、eBay現行出品、写真判読 | https://www.ebay.ie/itm/326873064444 ／画像 https://i.ebayimg.com/images/g/uEAAAOSw~5VgAdJC/s-l1600.jpg |
 | 1797 | Спорт（ボディ内部番号461） | 「比較的古い」 | 私蔵（仏所有者） | http://www.collection-appareils.fr/phpBB3/viewtopic.php?p=231444 |
 | 2240 | Спорт（PK0635、全黒） | — | 私蔵（Ilya Stolyar） | https://www.mikeeckman.com/sovietcams/indexbe96.html |
 | 2456 | Спорт（「Jupiter-10」と記載※） | — | Christie's | https://www.christies.com/en/lot/lot-831546 |
@@ -48,13 +51,18 @@
 | 2986 | Спорт（真鍮前面、後年の改造と判定） | 「初期型」 | 私蔵、フォーラム報告 | https://ussrphoto.com/modern/Forum/topic.asp?TOPIC_ID=281 |
 | 3623 | Спорт過渡型（PK0645、ГОМЗ刻印なし） | — | 私蔵 | https://www.mikeeckman.com/sovietcams/indexbe96.html |
 | 4195 | Спорт | — | £242、Christie's lot 330 | https://www.christies.com/en/lot/lot-3542069 |
+| 3984 | Спорт（ИНДУСТАР-10表記） | — | €1,000、Fotohandel Delfshaven在庫、写真判読（SKUとも一致） | https://fotohandeldelfshaven.nl/product/gomz-sport-rare-russian-made-collectible-slr/ |
 | 4582 | Спорт | — | £329、Christie's lot 225 | https://www.christies.com/lot/lot-1932226 |
+| 4720 | Спорт | — | £33、Christie's lot 215（本文スニペット、写真未確認） | https://www.christies.com/en/lot/lot-3610110 |
 | 5195 | Спорт | 「rather early」 | 私蔵 | https://www.pentax-slr.com/71760573.html |
+| 4829 | Спорт（ИНДУСТАР10表記、日本国内所有者個体） | — | 写真判読 | https://note.com/youtan_5cmf2/n/na53883cf0632 ／画像 https://assets.st-note.com/production/uploads/images/220703167/picture_pc_e81190f064bf3b48bd1ea68cb24fddd7.jpg |
+| 4910 | Спорт | c.1938（販売側主張） | $1,080、2024-11-09 Tamarkin lot 322（公式カタログPDF本文） | https://flynngraphics.ca/wp-content/uploads/2024/11/Tamarkin-2024-Catalogue.pdf |
 | 5282 | Спорт（Koslovコレクション） | — | Christie's | https://www.christies.com/en/lot/lot-1382639 |
 | 5410 | Спорт | — | Christie's | https://www.christies.com/lot/cnopm-sport-camerawith-a-f35-5cm-lens-677584/?intObjectID=677584&lid=1 |
 | 5492 | Спорт（「Jupiter-10」と記載※） | — | $300、2010-07-18 Leonard Joel | https://auctions.leonardjoel.com.au/asp/fullcatalogue.asp?salelot=LJ5443+++172+&refno=40014973 |
 | 5835 | **レンズ単体**Индустар-10（Спорт用と推定） | 1930年代 | 見積$200–400、Tamarkin 2026春 lot 94 | https://www.tamarkinauctions.com/assets/results/catalog/TAMARKIN-SPRING-2026.pdf |
 | 6286 | Спорт | — | £440／£198の2記録（再出品の疑い） | https://www.christies.com/en/lot/lot-3411696 |
+| 6147 | Спорт（カセット2個付き） | — | £495、Christie's lot 204（本文スニペット、写真未確認） | https://www.christies.com/en/lot/lot-3660148 |
 | 6996 | Спорт（速度表記1/25–1/300でСпорт-1系の可能性） | — | $2,000、2024-01-19 Mercari出品 | https://www.mercari.com/us/item/m97859261914/ |
 | 7473 | Спорт | — | Christie's | https://www.christies.com/lot/a-35mm-cnopm-sport-camera-with-a-3629197/?intObjectID=3629197&lid=1 |
 | 7622 | Спорт | — | 見積200–300、2002-03-28 Neales | https://www.icollector.com/Fine-Art-Sale_as1357_p8 |
@@ -71,6 +79,8 @@
 | 12567 | Спорт | — | £191、Christie's lot 213 | https://www.christies.com/en/lot/lot-1383812 |
 | 12847 | Спорт | 1938 | €1,100、Coeln販売済 | https://coelncameras.com/products/gomz-sport-cnopm-olc-899 |
 | 13147 | Спорт（ロシアカメラ一括ロット内） | — | Christie's | https://www.christies.com/lot/lot-4141394 |
+| 13077 | Спорт（И-10表記＋プリズム・ロゴ、茶革ケース付き） | — | £250、2025-05-20 Special Auction Services lot 48、写真判読 | https://auction.specialauctionservices.com/auction/search/?au=123 ／画像 https://specialauctionservices.goauction.co.uk/stock/71562-0.jpg |
+| 14009 | Спорт（И-10表記、Wikimedia Commons掲載） | — | 写真判読 | https://commons.wikimedia.org/wiki/Category:GOMZ_Sport ／画像 https://upload.wikimedia.org/wikipedia/commons/4/41/GOMZ_Sport.jpg |
 | 13737 | Спорт | — | Christie's | https://www.christies.com/en/lot/lot-1985370 |
 | 14895 | Спорт（「Гельвета」と併記、純正ケース付き） | 1937–1941 | 40,000ルーブル、Monetnik販売中 | https://www.monetnik.ru/antikvariat/tehnika/fototehnika/fotoapparaty/plenochnye/fotoapparat-585130/ |
 | 15286 | Спорт | — | Christie's | https://www.christies.com/en/lot/lot-4241762 |
@@ -79,6 +89,8 @@
 | 16020 | Спорт最終ロット（И-10表記、**ボディ番号9469**、試作6.3/100mm付属） | 1941 | 不落札、見積€10,000–12,000 Leitz Auction lot 464 | https://www.leitz-auction.com/en/GOMZ-Sport-Last-Batch-Outfit/A03993 |
 | 16234 | Спорт | — | Christie's | https://www.christies.com/en/lot/lot-3646175 |
 | 16728 | Спорт後期型（絞りf16まで） | 「後期型」 | fotoussrレビュー個体 | https://fotoussr.ru/cameras/sport/ |
+| 17089 | Спорт（И-10表記＋プリズム・ロゴ、絞り16まで） | — | €1,199、Kamerastore販売済、写真判読 | https://kamerastore.com/products/gomz-sport ／画像 https://kamerastore.com/cdn/shop/products/Gomz-Sport-enzdw3.jpg |
+| 17195 | Спорт（И-10表記＋プリズム・ロゴ、絞り16まで。**現時点の最高番号**） | — | Mike Eckmanレビュー個体、写真判読 | https://www.mikeeckman.com/2024/07/gomz-sport-1935/ ／画像 https://mikeeckman.com/wp-content/uploads/2024/05/GOMZSport-1-2.jpg |
 
 ※2456と5492は「Jupiter-10」と書かれている。Спорт標準レンズは
 Индустар-10／И-10であり、カタログの誤記か交換レンズかは未確認。そのまま記録した。
@@ -129,19 +141,38 @@
 Classic後期（ロゴ変更後、1万番台）／Спорт-1系（2桁リセット、1940年）」
 という大まかな区分までである。
 
-確認できた範囲は37〜16728。Гельвета初期型と明記された番号付き個体は135のみ。
-「約19,000」が上限という主張はあるが、17,000番台以上の具体的な個体記録は
-今回確認できなかった。
+確認できた範囲は29〜17195（Спорт-1系2桁を含む）。17,000番台は17089・17195の2件で、
+上限「約19,000」説は具体例で裏付けが進んだ。Гельвета初期型と明記された番号付き個体は135のみ。
+
+
+## 試作レンズ（別系列）
+
+| 番号 | 個体 | 出典 |
+|---|---|---|
+| 3004 | 灰色塗装GOIテスト機＋試作Индустар 2.5/52mm（「№ 3004」「ИНДУСТАР 1:2,5 F=5,2」を写真判読、ロット本文とも一致。ボディ無番号）。€26,400、2023-11-25 Leitz Photographica lot 360 | https://www.leitz-auction.com/en/GOI-Sport-Test-Camera-with-GOI-5.2cm-prototype-lens/A00363 |
+
+量産Индустар-10の番号系列とは別物として扱う。
+
+## 部分判読（台帳入り保留）
+
+- ?1698：sovietcameras.org特集画像。先頭が「№」か数字か解像度不足で確定できない。
+  https://sovietcameras.org/sport/ ／画像 https://sovietcameras.org/wp-content/uploads/2020/03/sport-camera-featured-image.jpg
+- Политехнический музей掲載画像の布ラベル手書き「16705」は収蔵・管理番号とみられ、
+  レンズ番号ではないため台帳に入れない。
+
+## 写真判読できなかった対象
+
+- Flints 2025-11-12 lot 236（£680）：ロットページ特定できず、写真取得不可。
+- Helios-44試作付きSport（£3,476）：価格ページのみ残存、写真・本文取得不可。
+- Wetzlar Camera Auctions 2025-10-11の1941年後期型：ロット・写真に到達できず。
+- Kabzamalov Photo、Collectors Weekly：画像URL抽出できず未判読。
+- Flickr：該当なし。Instagram：既知2896以外に新規特定できず。
 
 ## 行き止まり
 
-- 日本語ショップ・ブログでレンズ番号を明記した個体記録、ヤフオク過去出品ページ。
-  国内では1～2か月に1台程度出品され相場7万～12万円という所有者記録はある。
-  https://note.com/youtan_5cmf2/n/na53883cf0632
-- Wikimedia Commons／Flickrで番号判読可能な写真。
+- 日本語ショップ・ブログのテキスト記録、ヤフオク過去出品ページ（note写真から4829を判読済み）。
 - avito.ru、meshok.net、goskatalog.ru、rangefinder.ru、vk.comの番号付き記録。
   ロシア国内で番号を明記した販売例はMonetnikの14895のみ。
-- eBay現行出品（£1,099、英国）は説明文に番号なし。写真判読は未実施。
-- Kamerastore、Tamarkin 2024年lot 322、CameraWorth販売記録20件はいずれも番号非公表。
-- 試作PK0605–PK0608、GOI 2.5/52mm試作、Helios-44試作のレンズ番号。
+- CameraWorth販売記録20件は番号非公表（Kamerastore・Tamarkinは判読／本文で確定済み）。
+- 試作PK0605–PK0608、Helios-44試作のレンズ番号（GOI試作は3004と確定）。
 - Спорт-1系2桁番号の上限と生産台数。
