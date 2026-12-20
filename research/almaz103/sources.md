@@ -105,3 +105,15 @@
 - Волосов Д.С.：https://ru.wikipedia.org/wiki/Волосов,_Давид_Самуилович
 - Paracampo Filho『100 Years of LOMO』第3部・第5部：https://ussrphoto.com/Wiki/Content/files/1602/100YearsLomoPart3.pdf ／ https://ussrphoto.com/Wiki/Content/files/1602/100YearsLomoPart5.pdf
 - sovietcameras.org「Almaz」：https://sovietcameras.org/almaz/
+
+## 第6次調査（F2・X-1・LX との比較、20周）で追加した出典（2026-12-20）
+
+- Nikon F2：https://ru.wikipedia.org/wiki/Nikon_F2
+- Minolta XK / XM / X-1：https://ru.wikipedia.org/wiki/Minolta_XK
+- Pentax LX：https://ru.wikipedia.org/wiki/Pentax_LX
+- Алмаз-103（ウィキ原文）：https://ru.wikipedia.org/wiki/Алмаз-103
+- xalmaz「Алмаз-101／102／103 の概要」：http://xalmaz.infinityfreeapp.com/desca101.htm ／ http://xalmaz.infinityfreeapp.com/desca102.htm ／ http://xalmaz.infinityfreeapp.com/desca103.htm
+- xalmaz「FVL による Алмаз 一族の見方」：http://xalmaz.infinityfreeapp.com/itmind.htm
+- xalmaz「250枚撮り裏蓋」：http://xalmaz.infinityfreeapp.com/fm250.htm
+- sovietcameras.org「Almaz」：https://sovietcameras.org/almaz/
+- 読めなかったもの：photo-escape.ru「Советский Nikon」（Cloudflare で遮断）、mail-archive の PDML 投稿（522 エラー）

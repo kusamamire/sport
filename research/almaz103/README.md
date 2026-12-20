@@ -10,6 +10,8 @@
 - [第4報（20周：発明者証・座談会全文・実例）](round4-20-iterations.md)
 - [第5報（追加20周：誌面全号検索・特許・実例レジストリ）](round5-20-iterations.md)
 - [第6報（F2・X-1・LXとの類似点20周）](round6-comparisons.md)
+- [第5報b（別スレッドの20周：西独出願 DE1797033／Щёлоков の発明者証／LOMO 総裁／Волна の設計者候補）](round5b-patents-people.md)
+- [第6報b（別スレッドの20周：F2・X-1・LX の類似点、一覧表と Алмаз-101 計画の比較）](round6b-similarities-f2-x1-lx.md)
 - [出典一覧](sources.md)
 - [保存資料の案内](sources/README.md)
 - [当時の紹介記事・書誌情報（1981・1983年）](sources/sovetskoe-foto-1981-1983.html)
