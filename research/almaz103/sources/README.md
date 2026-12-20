@@ -15,7 +15,13 @@
 - 1983年『Советское фото』第7号（記事は40–43頁）の全号PDF：<https://archive.org/download/sovphoto_v1_1983_07/SovetskoePhoto_1983-07.pdf>
 - 1988年『Советское фото』第3号（記事は44–45頁）のスキャンPDF：<https://warwolf.org/vakir/Sovetskoe_foto/1988_03.pdf>
 - 1988年記事のウェブ再録：<https://urban2080.ru/?p=6885>
+- 1979年版「Алмаз 102」取扱説明書PDF：<https://eugigufo.net/files/photovideo/photo/almaz102.pdf>
 - 1985年版「Алмаз 103」取扱説明書PDF：<https://eugigufo.net/files/photovideo/photo/almaz103.pdf>
+- ГОИ「Отчёт НГ12-458-85 о работе 140-08-85」（1986年、信頼性試験報告のテキスト再録）：<https://www.zenitcamera.ru/archive/misc/report-goi-professional-reliability.html>
+- 1987年9月24日「Главных конструкторов」評議会決定のテキスト再録：<https://www.zenitcamera.com/archive/misc/counsil-solution-1987.html>
+- Алмаз-101試作機の資料ページ：<https://urban2080.ru/?p=6844>
+- Алмаз-102の機種・版別記録：<https://urban2080.ru/?p=6856>
+- Алмаз-104試作機の資料ページ：<https://urban2080.ru/?p=6908>
 - SU609104公報本文：<https://poleznayamodel.ru/patent/60/609104.html>
 - SU1413578A1：<https://patents.google.com/patent/SU1413578A1/ru>
 - SU934823A1の公報PDF：<https://patentimages.storage.googleapis.com/e2/45/39/e62568b5b712e7/SU934823A1.pdf>
@@ -31,7 +37,7 @@
 
 ## 追加調査の範囲
 
-追加調査では、当時記事の書誌、1988年座談会再録、仕様書、工場系譜を補助する後年資料、特許公報、1991年の修理記事索引を照合しました。根拠の強さは一様ではありません。原誌の本文を再録で確認したもの、索引で掲載事実のみ確認したもの、収集家・技術者の後年解説による推定を、報告書と個別カードで区別しています。特に1987年評議会決定ページはアーカイブの項目としてリンクし、原決定本文の全内容を確認した資料としては扱っていません。
+追加調査では、当時記事の書誌、1988年座談会再録、仕様書、工場系譜を補助する後年資料、特許公報、1991年の修理記事索引を照合しました。根拠の強さは一様ではありません。原誌の本文を再録で確認したもの、索引で掲載事実のみ確認したもの、収集家・技術者の後年解説による推定を、報告書と個別カードで区別しています。1987年評議会決定はアーカイブ上のテキスト再録を読みましたが、署名入り原本のスキャンと照合したものではありません。ГОИ報告も公開アーカイブのテキスト再録を根拠にしています。
 
 ## 原本をリポジトリに複製していない理由
 
