@@ -1,6 +1,6 @@
 # Гельвета／Спорт 出典一覧
 
-調査日: 2026-12-20。`sources/pdf/` の保存ファイルと元のURLの対応は、保存が終わり次第ここに追記する。
+調査日: 2026-12-20。`sources/` の保存ファイルと元のURLの対応は、保存が終わり次第ここに追記する。
 
 ## 当時資料・転載
 
@@ -37,16 +37,16 @@
 
 ## 保存ファイル（2026-12-20取得）
 
-ブラウザにHTML保存機能がなかったため、WebページはPDFとして保存した。Kosmo Fotoのシャッター記事は `../../almaz103/sources/pdf/kosmofoto_soviet-slr-shutter-design.pdf` に保存した。
+ブラウザにHTML保存機能がなかったため、WebページはPDFとして保存した。Kosmo Fotoのシャッター記事は `../almaz-103/sources/kosmofoto_soviet-slr-shutter-design.pdf` に保存した。
 
 | ファイル | 元URL |
 |---|---|
-| sources/pdf/fotoussr_sport-gelveta.pdf | https://fotoussr.ru/cameras/sport/ |
-| sources/pdf/polymus_sport-camera.pdf | https://polymus.ru/collection/detail/zerkalnyy-maloformatnyy-fotoapparat-sport |
-| sources/pdf/ussrphoto_1935-01.pdf | https://ussrphoto.com/modern/Magazine/1935/01/a13.html |
-| sources/pdf/photohistory_kamera-sport_1936-07.pdf | https://photohistory.ru/1207248190403516.html |
-| sources/pdf/ussrphoto_1939-07_camera-sport.pdf | https://ussrphoto.com/modern/Magazine/1939/07/a21.html |
-| sources/pdf/photohistory_etapy.pdf | https://photohistory.ru/1207248170259168.html |
+| sources/fotoussr_sport-gelveta.pdf | https://fotoussr.ru/cameras/sport/ |
+| sources/polymus_sport-camera.pdf | https://polymus.ru/collection/detail/zerkalnyy-maloformatnyy-fotoapparat-sport |
+| sources/ussrphoto_1935-01.pdf | https://ussrphoto.com/modern/Magazine/1935/01/a13.html |
+| sources/photohistory_kamera-sport_1936-07.pdf | https://photohistory.ru/1207248190403516.html |
+| sources/ussrphoto_1939-07_camera-sport.pdf | https://ussrphoto.com/modern/Magazine/1939/07/a21.html |
+| sources/photohistory_etapy.pdf | https://photohistory.ru/1207248170259168.html |
 
 保存できなかったもの:
 
