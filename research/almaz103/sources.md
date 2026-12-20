@@ -72,3 +72,18 @@
 - 発明者証 SU477381A1（Холомянский、Гольдин К.Р.）：https://patents.google.com/patent/SU477381A1/ru
 - 発明者証 SU1190340A1（Биюшкин、Холомянский）：https://patents.google.com/patent/SU1190340A1/ru
 - 国家計量登録簿 3705-73（п/я А-1705）：https://grmetr.ru/gosreestr/346507-3705-73-uim-23
+
+## 第4次調査（20周）で追加した出典（2026-12-20）
+
+本文は複製せず、URLだけを記録する。短い抜き書きは [round4-20-iterations.md](round4-20-iterations.md) にある。
+
+- 発明者証 SU270493A1（А.П. Авдонин、В.С. Прийменко）：https://patents.google.com/patent/SU270493A1/ru
+- 発明者証 SU732777A1、SU690424A1（Холомянский、Бела-Белов）：https://patents.google.com/patent/SU732777A1/ru ／ https://patents.google.com/patent/SU690424A1/ru
+- 発明者証 SU608115A1（Беседский、フィルムカウンター）：https://patents.google.com/patent/SU608115A1/ru
+- ロシア語版 Wikipedia「Корницкий, Игорь Петрович」：https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D1%80%D0%BD%D0%B8%D1%86%D0%BA%D0%B8%D0%B9,_%D0%98%D0%B3%D0%BE%D1%80%D1%8C_%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D0%B8%D1%87
+- G. アブラーモフ「ЛОМО и Ломография」：http://www.photohistory.ru/LOMOgrafia.html
+- 『Советское фото』1988年3号座談会の全文転載（urban2080.ru）：https://urban2080.ru/?p=6885
+- ライツ・オークション Almaz-102 試作機（800009）：https://www.leitz-auction.com/en/Lomo-Almaz-102-prototype/AI-41-40945
+- ライツ・オークション Яшма-K 試作レンズ：https://www.leitz-auction.com/en/GOI-Jachma-K-MC-2.8-300mm-prototype/A02516
+- xalmaz「Яшма 2К」：http://xalmaz.infinityfreeapp.com/yashma2.htm
+- ussrcameras.ru カタログ563（103、8603331）：https://www.ussrcameras.ru/catalog/563
