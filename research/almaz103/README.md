@@ -13,6 +13,7 @@
 - [第5報b（別スレッドの20周：西独出願 DE1797033／Щёлоков の発明者証／LOMO 総裁／Волна の設計者候補）](round5b-patents-people.md)
 - [第6報b（別スレッドの20周：F2・X-1・LX の類似点、一覧表と Алмаз-101 計画の比較）](round6b-similarities-f2-x1-lx.md)
 - [第7報（F2・X-1 との深掘り：説明書と仕様書の項目ごとの突き合わせ）](round7-f2-x1-deep-dive.md)
+- [シリアルナンバー一覧（各タイプ）](serials.md)
 - [出典一覧](sources.md)
 - [保存資料の案内](sources/README.md)
 - [当時の紹介記事・書誌情報（1981・1983年）](sources/sovetskoe-foto-1981-1983.html)
@@ -21,5 +22,6 @@
 - [シャッター関連のソ連特許・著者証明](sources/shutter-patents.html)
 
 このリポジトリは公開設定です。雑誌全号や取扱説明書のスキャンは複製せず、書誌情報・調査メモをHTML/Markdownで置き、原資料のURLへリンクしています。
+
 
 
