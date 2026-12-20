@@ -5,3 +5,4 @@
 - [ソ連製一眼レフ「アルマーズ103」と関連機](research/almaz103/README.md)
 - [「ゲリヴェータ／スポーツ」とゲリガル](research/gelveta-sport/README.md)
   - [第5報：『Советское фото』ロシア語原本 1934〜41年](research/gelveta-sport/addendum4.md)
+  - [第6報：発売と利用者の記事、周辺人物の再探索](research/gelveta-sport/addendum5.md)

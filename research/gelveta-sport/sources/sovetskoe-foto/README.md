@@ -21,3 +21,9 @@
 | sf1940-01 | 1940年1号 | https://electro.nekrasovka.ru/books/6175447 |
 | sf1940-12 | 1940年12号 | https://electro.nekrasovka.ru/books/6176280 |
 | sf1941-02 | 1941年2号 | https://electro.nekrasovka.ru/books/6176281 |
+| sf1938-08-ocr | 1938年8号 44ページ（OCR） | https://electro.nekrasovka.ru/books/1937 |
+| sf1938-09-ocr | 1938年9号 48・64ページ（OCR） | https://electro.nekrasovka.ru/books/1943 |
+| sf1940-05 | 1940年5号 | https://electro.nekrasovka.ru/books/6175942 |
+| sf1940-06 | 1940年6号 | https://electro.nekrasovka.ru/books/6175943 |
+| sf1940-10 | 1940年10号 | https://electro.nekrasovka.ru/books/6176277 |
+| sf1940-11 | 1940年11号 | https://electro.nekrasovka.ru/books/6176278 |

@@ -39,3 +39,9 @@
 | 〔公式〕『Советское фото』1940年12号 Грюнталь | sf1940-12.txt | https://electro.nekrasovka.ru/books/6176280 | 3周・ネクラーソフ図書館 |
 | 〔公式〕『Советское фото』1941年2号 | sf1941-02.txt | https://electro.nekrasovka.ru/books/6176281 | 3周・ネクラーソフ図書館 |
 | 〔公式〕SU46129A1 Грейферный механизм для киносъемочного аппарата | su46129.md | https://patents.google.com/patent/SU46129A1/ru | 3周・Google Patents 発明者検索 |
+| 〔公式〕『Советское фото』1938年8号 修理の記事（OCR） | sf1938-08-ocr.md | https://electro.nekrasovka.ru/books/1937 | 4周・ネクラーソフ図書館 |
+| 〔公式〕『Советское фото』1938年9号 発売ニュース（OCR） | sf1938-09-ocr.md | https://electro.nekrasovka.ru/books/1943 | 4周・ネクラーソフ図書館 |
+| 〔公式〕『Советское фото』1940年5号 Сухов | sf1940-05.txt | https://electro.nekrasovka.ru/books/6175942 | 4周・ネクラーソフ図書館 |
+| 〔公式〕『Советское фото』1940年6号 Петров | sf1940-06.txt | https://electro.nekrasovka.ru/books/6175943 | 4周・ネクラーソフ図書館 |
+| 〔公式〕『Советское фото』1940年10号 Иловайский | sf1940-10.txt | https://electro.nekrasovka.ru/books/6176277 | 4周・ネクラーソフ図書館 |
+| 〔公式〕『Советское фото』1940年11号 Магеровский | sf1940-11.txt | https://electro.nekrasovka.ru/books/6176278 | 4周・ネクラーソフ図書館 |
