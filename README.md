@@ -9,3 +9,4 @@
   - [第8報：Гельвета／Спортのボディ刻印シリアル番号](research/gelveta-sport/addendum6.md)
 - [第7報：Gelveta／Sportのレンズ番号一覧（20巡調査）](research/gelveta-sport/serial-numbers.md)
 - [本のプロット案20個（スポルト→アルマズ）](research/book-plot-20.md)
+- [本の構成案（論評・スポルト／アルマズ二部構成）](research/book-structure.md)
