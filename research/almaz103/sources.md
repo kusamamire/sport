@@ -87,3 +87,21 @@
 - ライツ・オークション Яшма-K 試作レンズ：https://www.leitz-auction.com/en/GOI-Jachma-K-MC-2.8-300mm-prototype/A02516
 - xalmaz「Яшма 2К」：http://xalmaz.infinityfreeapp.com/yashma2.htm
 - ussrcameras.ru カタログ563（103、8603331）：https://www.ussrcameras.ru/catalog/563
+
+## 第5次調査（20周）で追加した出典（2026-12-20）
+
+- 発明者証 SU270484A1（日付の比較用）：https://patents.google.com/patent/SU270484A1/ru
+- 西独出願 DE1797033A1 / C3（Awdonin, Priimenko）：https://patents.google.com/patent/DE1797033A1/de ／ https://patents.google.com/patent/DE1797033C3/de
+- 発明者証 SU1471169A1（Анатолий Петрович Авдонин、1987年）：https://patents.google.com/patent/SU1471169A1/ru
+- 発明者証 SU477380A1、SU608114A1、SU673958A1、SU769475A1（Щелоков Ю.И.、Лакомкин А.И.、П/Я А-1705）：https://patents.google.com/patent/SU477380A1/ru ／ https://patents.google.com/patent/SU608114A1/ru ／ https://patents.google.com/patent/SU673958A1/ru ／ https://patents.google.com/patent/SU769475A1/ru
+- 発明者証 SU531115A1、SU624187A1（Волосов、Тарабукин ほか、П/Я Р-6681）：https://patents.google.com/patent/SU531115A1/ru ／ https://patents.google.com/patent/SU624187A1/ru
+- 発明者証 SU1775700A1（Тарабукин、ГОИ）：https://patents.google.com/patent/SU1775700A1/ru
+- Панфилов М.П. の経歴：https://proza.ru/2021/04/16/1 ／ https://ru.wikipedia.org/wiki/Панфилов,_Михаил_Панфилович
+- ЛОМО（歴代総裁）：https://ru.wikipedia.org/wiki/ЛОМО
+- Сергеев Д.В.：https://ru.wikipedia.org/wiki/Сергеев,_Дмитрий_Васильевич
+- Клебанов И.И.：https://ru.wikipedia.org/wiki/Клебанов,_Илья_Иосифович
+- Алмаз (фотоаппараты)：https://ru.wikipedia.org/wiki/Алмаз_(фотоаппараты)
+- Волна (объективы)：https://ru.wikipedia.org/wiki/Волна_(объективы)
+- Волосов Д.С.：https://ru.wikipedia.org/wiki/Волосов,_Давид_Самуилович
+- Paracampo Filho『100 Years of LOMO』第3部・第5部：https://ussrphoto.com/Wiki/Content/files/1602/100YearsLomoPart3.pdf ／ https://ussrphoto.com/Wiki/Content/files/1602/100YearsLomoPart5.pdf
+- sovietcameras.org「Almaz」：https://sovietcameras.org/almaz/
