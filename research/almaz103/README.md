@@ -14,6 +14,7 @@
 - [第6報b（別スレッドの20周：F2・X-1・LX の類似点、一覧表と Алмаз-101 計画の比較）](round6b-similarities-f2-x1-lx.md)
 - [第7報（F2・X-1 との深掘り：説明書と仕様書の項目ごとの突き合わせ）](round7-f2-x1-deep-dive.md)
 - [シリアルナンバー一覧（各タイプ）](serials.md)
+- [第8報（各タイプのシリアル番号：写真で確かめた刻印位置と番号の付け方、103 は26台・102 は8台）](round8-serial-numbers.md)
 - [出典一覧](sources.md)
 - [保存資料の案内](sources/README.md)
 - [当時の紹介記事・書誌情報（1981・1983年）](sources/sovetskoe-foto-1981-1983.html)

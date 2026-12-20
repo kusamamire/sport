@@ -127,3 +127,16 @@
 - The Rokkor Files「XK/XM/X-1」1・2ページ：https://www.rokkorfiles.com/XK.html ／ https://www.rokkorfiles.com/XK-2.html
 - Mike Eckman「LOMO Almaz 103 (1979)」：https://www.mikeeckman.com/2023/03/lomo-almaz-103-1979/
 - Paracampo Filho『100 Years of LOMO』第5部74頁（Алмаз-104 の表示）：https://ussrphoto.com/Wiki/Content/files/1602/100YearsLomoPart5.pdf
+
+## 第8報（シリアル番号）の出典
+
+- ussrcameras.ru の各個体頁（裏蓋内側の写真あり）: https://www.ussrcameras.ru/catalog/515 ／ https://www.ussrcameras.ru/catalog/275 ／ https://www.ussrcameras.ru/catalog/344 ／ https://www.ussrcameras.ru/catalog/137 ／ https://www.ussrcameras.ru/catalog/564 ／ https://www.ussrcameras.ru/catalog/345 ／ https://www.ussrcameras.ru/catalog/452 ／ https://www.ussrcameras.ru/catalog/366 ／ https://www.ussrcameras.ru/catalog/138 ／ https://www.ussrcameras.ru/catalog/721 ／ https://www.ussrcameras.ru/catalog/563 ／ https://www.ussrcameras.ru/catalog/342
+- sovietcams（mikeeckman.com の公式ミラー）: https://www.mikeeckman.com/sovietcams/indexcee5.html （103）／ https://www.mikeeckman.com/sovietcams/index38be.html （102）／ https://mikeeckman.com/sovietcams/index65c8.html （104）
+- Mike Eckman の Алмаз-103 記事（刻印位置）: https://mikeeckman.com/2023/03/lomo-almaz-103-1979/
+- fotoussr.ru の Алмаз-103 記事と写真: https://fotoussr.ru/cameras/almaz-103/ ／ https://fotoussr.ru/wp-content/uploads/2018/09/P8139128.jpg
+- Leitz Photographica Auction: https://www.leitz-auction.com/en/Lomo-Almaz-103/AI-13-16762 ／ https://www.leitz-auction.com/en/Lomo-Almaz-102/AI-14-17703 ／ https://www.leitz-auction.com/en/Lomo-Almaz-104/AI-14-17704 ／ https://www.leitz-auction.com/en/GOI-Jachma-K-MC-2.8-300mm-prototype/A02516
+- Flints Auctions: https://www.flintsauctions.com/auction/lot/lot-168---an-almaz-103-35mm-slr-camera/?lot=39518
+- camera-wiki.org: https://camera-wiki.org/wiki/Almaz
+- ussrphoto.com: https://ussrphoto.com/WIKI/default.asp?ContentID=108&Item=Almaz+103&ParentID=1&WikiCatID=12
+- Etsy 出品: https://www.etsy.com/listing/4345276411/almaz-103-lomo-camera-soviet-vintage ／ https://www.etsy.com/listing/1079867880/almaz-103-lomo-camera-soviet-vintage
+- xalmaz（番号の注意点）: http://xalmaz.infinityfreeapp.com/collinf.htm
