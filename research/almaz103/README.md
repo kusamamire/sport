@@ -6,6 +6,7 @@
 
 - [調査報告](report.md)
 - [追加調査（特許・設計者／当時の報道・生産年／関連機）](further-research.md)
+- [第3次調査（GOI報告書・1987年会議決定・Kマウントのライセンス・Гольдинの発明者証）](round3-research.md)
 - [出典一覧](sources.md)
 - [保存資料の案内](sources/README.md)
 - [当時の紹介記事・書誌情報（1981・1983年）](sources/sovetskoe-foto-1981-1983.html)
