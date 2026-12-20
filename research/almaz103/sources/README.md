@@ -7,6 +7,7 @@
 - [deep-dive-1988.html](deep-dive-1988.html)：1981・1983・1988年記事、設計者名、修理資料、個体差の追加調査カード。
 - [deep-dive-20-03.html](deep-dive-20-03.html)：LOMO修理手引き、1986〜89年のレンズ記事索引、現存個体の年代・仕様差。
 - [deep-dive-20-04.html](deep-dive-20-04.html)：1985年新聞広告、1987年技術誌、モーター接続、レンズ互換性・資料間の仕様差。
+- [deep-dive-20-06.html](deep-dive-20-06.html)：Nikon F2・Minolta X-1/XK/XM・Pentax LXとの20観点比較。一次説明書・メーカー年表と後年の設計系譜記述を分離。
 - [shutter-patents.html](shutter-patents.html)：SU609104、SU1413578A1、SU1267342A1と、混同しやすい公報の整理。
 - [sovetskoe-foto-1981-1983.html](sovetskoe-foto-1981-1983.html)：1981・1983年記事の書誌・入手先。
 - [sovetskoe-foto-1988.html](sovetskoe-foto-1988.html)：1988年記事の書誌・本文再録・スキャン。
@@ -45,6 +46,25 @@
 - A. Avdoninのフルネームを記す後年のカメラ史記事：<https://foranganda.ru/%D1%83%D1%82%D0%B5%D1%80%D1%8F%D0%BD%D0%BD%D1%8B%D0%B9-%D0%B0%D0%BB%D0%BC%D0%B0%D0%B7/>
 - LOMO Sokol史におけるA. P. Avdoninの記載：<https://www.mikeeckman.com/sovietcams/index38b1.html>
 - 1985–86年とされる103個体の収蔵記録：<https://www.ussrcameras.ru/catalog/563>
+
+## Nikon F2・Minolta X-1・Pentax LX比較で追加した資料
+
+
+- 1985年Almaz-103取扱説明書（ロシア語本文）：<https://eugigufo.net/files/photovideo/photo/almaz103.pdf>
+- 1979年Almaz-102取扱説明書（TTL測光プリズム）：<https://eugigufo.net/files/photovideo/photo/almaz102.pdf>
+- Nikon公式 F2開発史：<https://imaging.nikon.com/imaging/information/chronicle/history-f2/index.html>
+- Minolta XK/XM/X-1取扱説明書スキャン：<https://allphotolenses.com/public/files/pdfs/5d91d56535a2158d50151c6c3cc96be6.pdf>
+- Minolta XK/XM仕様一覧：<https://mir.com.my/rb/photography/hardwares/classics/minoltaxk/htmls/spec.htm>
+- Minolta X-1/XM/XKの機種史：<https://bluemooncamera.com/museum/exhibit/263/minolta-x-1---xm---xk>
+- Pentax LX取扱説明書（Ricoh Imaging掲載）：<https://www.ricoh-imaging.co.jp/japan/support/man-pdf/lx.pdf>
+- Pentax公式年表：<https://www.ricoh-imaging.co.jp/english/pentax/pentaxhistory/course/>
+- Almaz-103のロシア語機種記録（Nikon F2を設計参照機とする後年記述）：<https://urban2080.ru/?p=6877>
+- РОСФОТО Almaz-103（Nikon Fを原型とする記述）：<https://rosphoto.org/almaz/>
+- ロシア語Almazファミリー技術解説：<https://fotoussr.ru/articles/fotoapparaty-almaz/>
+- AlmazアクセサリーとNikon F2用アクセサリーの比較：<https://www.nocsensei.com/camera/tecnica/marco-cavina/marcocavina/le-fotocamere-lomo-almaz-seconda-parte/>
+- Almaz-103とNikon F2の実機比較：<https://mikeeckman.com/2023/03/lomo-almaz-103-1979/>
+- Almaz各型とFM-250の機種別記録：<https://liveviewer.ru/2015/08/1200-fotoapparatov-sssr-glava-i-fototehnika-obshhego-naznacheniya-leningradskij-gosudarstvennyj-optikomehanicheskij-zavod-gomz-semejstvo-almaz/>
+
 
 ## 追加調査の範囲
 
