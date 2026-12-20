@@ -1,6 +1,6 @@
 # Гельвета／Спорт 出典一覧
 
-調査日: 2026-12-20。`sources/pdf/` の保存ファイルと元のURLの対応は、保存が終わり次第ここに追記する。
+調査日: 2026-12-20（第2報 addendum.md 分を追記）。下表の `sources/pdf/` のPDFは取得済みだが、2026-12-20時点でリポジトリには未格納（sport-additions-v2.zip 内）。
 
 ## 当時資料・転載
 
@@ -30,9 +30,18 @@
 - ゲリガル人物ページ（kino-teatr.ru）
   http://m.kino-teatr.ru/kino/operator/sov/290895/bio/
 
-## 採用しなかったもの
+## 特許・発明者証（第2報で確定）
 
-- Instagram要約による発明者証「No.41840」の主張。特許データベースで裏付けられなかった。
+- SU38862（基本証、出願1931年10月16日、公布1934年9月30日）
+  https://patents.google.com/patent/SU38862A1/ru
+- SU41840（従属証、出願1934年4月28日、公布1935年2月28日）
+  https://patents.google.com/patent/SU41840A1/ru
+- SU114106（扇形シャッター、出願1957年3月21日、公布1957年11月30日）
+  https://patents.google.com/patent/SU114106A1/ru
+
+## 訂正
+
+- 第1報ではInstagram要約による発明者証「No.41840」を裏付けなしとして採用しなかったが、第2報でSU41840として実在が確定した。番号についてはInstagram要約が正しかった。
   https://www.instagram.com/reel/DbTZZsMNCuy/
 
 ## 保存ファイル（2026-12-20取得）
