@@ -6,6 +6,7 @@
 
 - [deep-dive-1988.html](deep-dive-1988.html)：1981・1983・1988年記事、設計者名、修理資料、個体差の追加調査カード。
 - [deep-dive-20-03.html](deep-dive-20-03.html)：LOMO修理手引き、1986〜89年のレンズ記事索引、現存個体の年代・仕様差。
+- [deep-dive-20-04.html](deep-dive-20-04.html)：1985年新聞広告、1987年技術誌、モーター接続、レンズ互換性・資料間の仕様差。
 - [shutter-patents.html](shutter-patents.html)：SU609104、SU1413578A1、SU1267342A1と、混同しやすい公報の整理。
 - [sovetskoe-foto-1981-1983.html](sovetskoe-foto-1981-1983.html)：1981・1983年記事の書誌・入手先。
 - [sovetskoe-foto-1988.html](sovetskoe-foto-1988.html)：1988年記事の書誌・本文再録・スキャン。
@@ -34,6 +35,12 @@
 - 『Фотография』1986年第8号・1987年第4号・1989年第11号のレンズ・マウント記事索引：<https://n-t.ru/ii/ft/r1013.htm>／<https://n-t.ru/ii/ft/r1014.htm>
 - LOMO「Алмаз 103」中修理手引きの公開スキャン/OCR（表紙年1985、印刷注文番号6403・1984年9月18日）：<https://manualzz.com/doc/10183604/lomo-almaz-103-fotoapparat-rukovodstvo-po-remontu>
 - Almaz-103の現存個体・シリアル系列の収集記録：<https://www.mikeeckman.com/sovietcams/indexcee5.html>
+- 1985年10月16日『Заря Востока』広告（295ルーブル、トビリシの販売案内）：<https://dspace.nplg.gov.ge/bitstream/1234/537534/1/Zaria_Vostoka_1985_N239.pdf#page=4>
+- 『Для умелых рук』1987年第7号、国産一眼レフ比較表：<https://djvu.online/file/lAOC3XkhdCl8q>
+- 『Фотолюбитель-конструктор』1989年、Almaz-103のM42/Kアダプター改造例：<https://djvu.online/file/PR4zFxavJbDnT>
+- 『Фотография』1988年第7号のAlmaz-103用モータードライブ記事索引：<https://n-t.ru/ii/ft/r1078.htm>
+- Kマウント用レンズの仕様・開発状況一覧（後年編纂）：<https://ussrphoto.com/modern/Wiki/default.asp?ContentID=826&Item=Lenses+Specifications+and+Comparison+Tables+2&ParentID=4&WikiCatID=86>
+- РОСФОТО Almaz-103機関ページ（仕様・年代に取扱説明書との相違あり）：<https://rosphoto.org/almaz/>
 - 現代の修理解説（著者が配布案内するページ）：<https://fotoussr.ru/articles/almaz-103-repair/>
 - A. Avdoninのフルネームを記す後年のカメラ史記事：<https://foranganda.ru/%D1%83%D1%82%D0%B5%D1%80%D1%8F%D0%BD%D0%BD%D1%8B%D0%B9-%D0%B0%D0%BB%D0%BC%D0%B0%D0%B7/>
 - LOMO Sokol史におけるA. P. Avdoninの記載：<https://www.mikeeckman.com/sovietcams/index38b1.html>
